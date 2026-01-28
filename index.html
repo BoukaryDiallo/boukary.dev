@@ -1,1363 +1,747 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-	<meta name="generator" content="Hugo 0.145.0"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
-<link rel="icon" href=/boukarydev.png type="image/gif">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boukary DIALLO - Cloud & DevOps Engineer. Je conçois des infrastructures cloud scalables et automatise les déploiements.">
+  <meta name="author" content="Boukary DIALLO">
 
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
->
-<link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-      media="print" onload="this.media='all'" />
-<noscript>
-  <link
-          href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-          rel="stylesheet">
-</noscript>
-
-    <meta property="og:image" content="https://f.uvatis.com/moi_noir_mentons.jpg">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-
-    <!-- Pour Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://f.uvatis.com/moi_noir_mentons.jpg">
-
-
-<link rel="stylesheet" href="/css/font.css" media="all">
-
-
-
-<meta property="og:url" content="https://boukary.dev/">
-  <meta property="og:site_name" content="Boukary DIALLO | Portfolio">
-  <meta property="og:title" content="Boukary DIALLO | Portfolio">
-  <meta property="og:description" content="Développeur fullstack. Passionné par la tech, l&#39;impact social, et les solutions digitales utiles.">
-  <meta property="og:locale" content="fr_fr">
+  <meta property="og:title" content="Boukary DIALLO - Cloud & DevOps Engineer">
+  <meta property="og:description" content="Je conçois des infrastructures cloud scalables et automatise les déploiements.">
   <meta property="og:type" content="website">
 
+  <title>Boukary DIALLO | Cloud & DevOps Engineer</title>
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Boukary DIALLO | Portfolio">
-  <meta name="twitter:description" content="Développeur fullstack. Passionné par la tech, l&#39;impact social, et les solutions digitales utiles.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
-
-<link rel="stylesheet" href="/bootstrap-5/css/bootstrap.min.css" media="all"><link rel="stylesheet" href="/css/header.css" media="all">
-<link rel="stylesheet" href="/css/footer.css" media="all">
-
-
-<link rel="stylesheet" href="/css/theme.css" media="all">
-
-<style>
-    :root {
-        --text-color: #343a40;
-        --text-secondary-color: #6c757d;
-        --text-link-color: #007bff;
-        --background-color: #eaedf0;
-        --secondary-background-color: #64ffda1a;
-        --primary-color: #007bff;
-        --secondary-color: #f8f9fa;
-
-         
-        --text-color-dark: #e4e6eb;
-        --text-secondary-color-dark: #b0b3b8;
-        --text-link-color-dark: #ffffff;
-        --background-color-dark: #18191a;
-        --secondary-background-color-dark: #212529;
-        --primary-color-dark: #ffffff;
-        --secondary-color-dark: #212529;
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#5b8a9a',
+          },
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            display: ['Alata', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          }
+        }
+      }
     }
-    body {
-        font-size: 1rem;
-        font-weight: 400;
-        line-height: 1.5;
-        text-align: left;
-    }
+  </script>
 
-    html {
-        background-color: var(--background-color) !important;
-    }
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
-    body::-webkit-scrollbar {
-        height: 0px;
-        width: 8px;
-        background-color: var(--background-color);
-    }
-
-    ::-webkit-scrollbar-track {
-        border-radius: 1rem;
-    }
-
-    ::-webkit-scrollbar-thumb {
-        border-radius: 1rem;
-        background: #b0b0b0;
-        outline: 1px solid var(--background-color);
-    }
-
-    #search-content::-webkit-scrollbar {
-        width: .5em;
-        height: .1em;
-        background-color: var(--background-color);
-    }
-</style>
-
-
-
-<meta name="description" content=Développeur&#32;fullstack.&#32;Passionné&#32;par&#32;la&#32;tech,&#32;l&#39;impact&#32;social,&#32;et&#32;les&#32;solutions&#32;digitales&#32;utiles.>
-<link rel="stylesheet" href="/css/index.css" media="all">
-<link rel="stylesheet" href="/css/projects.css" media="all">
-
-
-<script defer src="/fontawesome-6/all-6.4.2.js"></script>
-
-
-  
-  
-
-  <title>
-Boukary DIALLO | Portfolio
-
-  </title>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/custom.css">
 </head>
+<body class="min-h-screen antialiased">
 
-<body class="light">
-  
-  
-<script>
-    let localStorageValue = localStorage.getItem("pref-theme");
-    let mediaQuery = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  <!-- ========== HEADER ========== -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#" class="font-display text-xl">
+          <span class="text-primary">Boukary</span><span class="text-gray-800 dark:text-white">Dev</span>
+        </a>
 
-    switch (localStorageValue) {
-        case "dark":
-            document.body.classList.add('dark');
-            break;
-        case "light":
-            document.body.classList.remove('dark');
-            break;
-        default:
-            if (mediaQuery) {
-                document.body.classList.add('dark');
-            }
-            break;
-    }
-</script>
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#about" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">À propos</a>
+          <a href="#experience" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Expérience</a>
+          <a href="#projects" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Projets</a>
+          <a href="#certifications" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Certifications</a>
+          <a href="#contact" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Contact</a>
 
+          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+        </nav>
 
-
-
-<script>
-    var prevScrollPos = window.pageYOffset;
-    window.addEventListener("scroll", function showHeaderOnScroll() {
-        let profileHeaderElem = document.getElementById("profileHeader");
-        let currentScrollPos = window.pageYOffset;
-        let resetHeaderStyle = false;
-        let showNavBarOnScrollUp =  true ;
-        let showNavBar = showNavBarOnScrollUp ? prevScrollPos > currentScrollPos : currentScrollPos > 0;
-        if (showNavBar) {
-            profileHeaderElem.classList.add("showHeaderOnTop");
-        } else {
-            resetHeaderStyle = true;
-        }
-        if(currentScrollPos === 0) {
-            resetHeaderStyle = true;
-        }
-        if(resetHeaderStyle) {
-            profileHeaderElem.classList.remove("showHeaderOnTop");
-        }
-        prevScrollPos = currentScrollPos;
-    });
-</script>
-
-
-
-<header id="profileHeader">
-    <nav class="pt-3 navbar navbar-expand-lg animate">
-        <div class="container-fluid mx-xs-2 mx-sm-5 mx-md-5 mx-lg-5">
-            
-            <a class="navbar-brand primary-font text-wrap" href="/">
-                
-                <img src="/boukarydev.png" width="30" height="30"
-                    class="d-inline-block align-top">
-                BoukaryDev
-                
-            </a>
-
-            
-
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
-                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <svg aria-hidden="true" height="24" viewBox="0 0 16 16" version="1.1" width="24" data-view-component="true">
-                    <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>
-                </svg>
-            </button>
-
-            
-            <div class="collapse navbar-collapse text-wrap primary-font" id="navbarContent">
-                <ul class="navbar-nav ms-auto text-center">
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#about" aria-label="about">
-                            À propos
-                        </a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#experience"
-                            aria-label="experience">
-                            Experience
-                        </a>
-                    </li>
-                    
-
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#projects"
-                            aria-label="projects">
-                            Quelques projets
-                        </a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#achievements"
-                            aria-label="achievements">
-                            Certifications &amp; Formations
-                        </a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#contact"
-                            aria-label="contact">
-                            Me contacter
-                        </a>
-                    </li>
-                    
-
-                    
-
-                    
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        
-                        <div class="text-center">
-                            <button id="theme-toggle">
-                                <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                                </svg>
-                                <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="5"></circle>
-                                    <line x1="12" y1="1" x2="12" y2="3"></line>
-                                    <line x1="12" y1="21" x2="12" y2="23"></line>
-                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                                    <line x1="1" y1="12" x2="3" y2="12"></line>
-                                    <line x1="21" y1="12" x2="23" y2="12"></line>
-                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                                </svg>
-                            </button>
-                        </div>
-                    </li>
-                    
-
-                </ul>
-
-            </div>
+        <!-- Mobile -->
+        <div class="md:hidden flex items-center gap-2">
+          <button id="theme-toggle-mobile" class="p-2" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+          <button id="mobile-menu-button" class="p-2" aria-label="Menu">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
         </div>
-    </nav>
-</header>
-<div id="content">
-<section id="hero" class="py-5 align-middle">
-    <div class="container px-3 px-sm-5 px-md-5 px-lg-5 pt-lg-3">
-        <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-8 content animate" id="primary-font">
-                <span class="subtitle">
-                    Salut, je suis
-                </span>
-                <h1>
-                    Boukary DIALLO
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu md:hidden">
+        <nav class="flex flex-col gap-4 pt-4 pb-2">
+          <a href="#about" class="text-gray-600 dark:text-gray-400 hover:text-primary">À propos</a>
+          <a href="#experience" class="text-gray-600 dark:text-gray-400 hover:text-primary">Expérience</a>
+          <a href="#projects" class="text-gray-600 dark:text-gray-400 hover:text-primary">Projets</a>
+          <a href="#certifications" class="text-gray-600 dark:text-gray-400 hover:text-primary">Certifications</a>
+          <a href="#contact" class="text-gray-600 dark:text-gray-400 hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="min-h-screen flex items-center pt-20 pb-12">
+      <div class="max-w-6xl mx-auto px-6 w-full">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Content -->
+          <div class="order-2 lg:order-1">
+            <div class="space-y-6">
+              <div class="animate-fade-up">
+                <p class="text-primary font-medium mb-2">Salut, je suis</p>
+                <h1 class="font-display text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mb-4">
+                  Boukary DIALLO
                 </h1>
-                <h2>
-                    Je construis des applications utiles.
+                <h2 class="font-display text-2xl md:text-3xl text-gray-600 dark:text-gray-400">
+                  Cloud & DevOps Engineer
                 </h2>
-                <p class="hero-content">
-                    Un développeur d&rsquo;applications Web. J&rsquo;ai tendance à utiliser les technologies Web modernes pour créer des applications qui ont fière allure, qui sont fantastiques et qui fonctionnent correctement.
-                </p>
-                <div class="row">
-                    <div class="col-auto h-100">
-                        
-                        <a href="https://cal.com/boukary/30min" class="btn" ZgotmplZ
-			  
-                          target="_blank"
-                          >
-                            Réserver un call
-                        </a>
-                        
-                    </div>
-                    <div class="col-auto px-0 h-100"><span>
-    
-    <span class="px-1">
-        <a href="https://github.com/BoubakarPI"
-             target="_blank" 
-            class="btn social-icon"
-        >
-            <i class="fab fa-github"></i>
-        </a>
-    </span>
-    
-    <span class="px-1">
-        <a href="https://www.linkedin.com/in/boubakarpi/"
-             target="_blank" 
-            class="btn social-icon"
-        >
-            <i class="fab fa-linkedin"></i>
-        </a>
-    </span>
-    
+              </div>
 
-    
-</span>
-</div>
-                </div>
-            </div>
-            <div class="col-sm-12 col-md-12 col-lg-4">
-                <div class="row justify-content-center">
-                    <div class="col-sm-12 col-md-9 pt-5 image animate px-5 px-md-5 px-lg-0 text-center">
-                        <img src="/images/boukary_dev1.jpg"
-                            class="img-thumbnail mx-auto"
-                            alt=""
-                        >
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <div class="hero-bottom-svg d-md-block d-lg-block d-none">
-        <svg xmlns="http://www.w3.org/2000/svg" width="201" height="201" viewBox="0 0 201 201">
-            <g id="Group_1168" data-name="Group 1168" transform="translate(-384 -1392)">
-                <rect id="Rectangle_2206" data-name="Rectangle 2206" width="12" height="2" rx="1"
-                    transform="translate(391 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2271" data-name="Rectangle 2271" width="12" height="2" rx="1"
-                    transform="translate(391 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2238" data-name="Rectangle 2238" width="12" height="2" rx="1"
-                    transform="translate(391 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2278" data-name="Rectangle 2278" width="12" height="2" rx="1"
-                    transform="translate(391 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2222" data-name="Rectangle 2222" width="12" height="2" rx="1"
-                    transform="translate(391 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2272" data-name="Rectangle 2272" width="12" height="2" rx="1"
-                    transform="translate(391 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2241" data-name="Rectangle 2241" width="12" height="2" rx="1"
-                    transform="translate(391 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2288" data-name="Rectangle 2288" width="12" height="2" rx="1"
-                    transform="translate(391 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2214" data-name="Rectangle 2214" width="12" height="2" rx="1"
-                    transform="translate(499 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2289" data-name="Rectangle 2289" width="12" height="2" rx="1"
-                    transform="translate(499 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2256" data-name="Rectangle 2256" width="12" height="2" rx="1"
-                    transform="translate(499 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2290" data-name="Rectangle 2290" width="12" height="2" rx="1"
-                    transform="translate(499 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2231" data-name="Rectangle 2231" width="12" height="2" rx="1"
-                    transform="translate(499 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2291" data-name="Rectangle 2291" width="12" height="2" rx="1"
-                    transform="translate(499 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2257" data-name="Rectangle 2257" width="12" height="2" rx="1"
-                    transform="translate(499 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2292" data-name="Rectangle 2292" width="12" height="2" rx="1"
-                    transform="translate(499 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2210" data-name="Rectangle 2210" width="12" height="2" rx="1"
-                    transform="translate(445 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2279" data-name="Rectangle 2279" width="12" height="2" rx="1"
-                    transform="translate(445 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2248" data-name="Rectangle 2248" width="12" height="2" rx="1"
-                    transform="translate(445 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2280" data-name="Rectangle 2280" width="12" height="2" rx="1"
-                    transform="translate(445 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2226" data-name="Rectangle 2226" width="12" height="2" rx="1"
-                    transform="translate(445 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2281" data-name="Rectangle 2281" width="12" height="2" rx="1"
-                    transform="translate(445 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2249" data-name="Rectangle 2249" width="12" height="2" rx="1"
-                    transform="translate(445 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2293" data-name="Rectangle 2293" width="12" height="2" rx="1"
-                    transform="translate(445 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2219" data-name="Rectangle 2219" width="12" height="2" rx="1"
-                    transform="translate(553 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2310" data-name="Rectangle 2310" width="12" height="2" rx="1"
-                    transform="translate(553 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2262" data-name="Rectangle 2262" width="12" height="2" rx="1"
-                    transform="translate(553 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2311" data-name="Rectangle 2311" width="12" height="2" rx="1"
-                    transform="translate(553 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2232" data-name="Rectangle 2232" width="12" height="2" rx="1"
-                    transform="translate(553 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2312" data-name="Rectangle 2312" width="12" height="2" rx="1"
-                    transform="translate(553 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2263" data-name="Rectangle 2263" width="12" height="2" rx="1"
-                    transform="translate(553 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2313" data-name="Rectangle 2313" width="12" height="2" rx="1"
-                    transform="translate(553 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2209" data-name="Rectangle 2209" width="12" height="2" rx="1"
-                    transform="translate(418 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2273" data-name="Rectangle 2273" width="12" height="2" rx="1"
-                    transform="translate(418 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2242" data-name="Rectangle 2242" width="12" height="2" rx="1"
-                    transform="translate(418 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2282" data-name="Rectangle 2282" width="12" height="2" rx="1"
-                    transform="translate(418 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2223" data-name="Rectangle 2223" width="12" height="2" rx="1"
-                    transform="translate(418 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2274" data-name="Rectangle 2274" width="12" height="2" rx="1"
-                    transform="translate(418 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2243" data-name="Rectangle 2243" width="12" height="2" rx="1"
-                    transform="translate(418 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2294" data-name="Rectangle 2294" width="12" height="2" rx="1"
-                    transform="translate(418 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2217" data-name="Rectangle 2217" width="12" height="2" rx="1"
-                    transform="translate(526 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2314" data-name="Rectangle 2314" width="12" height="2" rx="1"
-                    transform="translate(526 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2258" data-name="Rectangle 2258" width="12" height="2" rx="1"
-                    transform="translate(526 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2315" data-name="Rectangle 2315" width="12" height="2" rx="1"
-                    transform="translate(526 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2233" data-name="Rectangle 2233" width="12" height="2" rx="1"
-                    transform="translate(526 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2316" data-name="Rectangle 2316" width="12" height="2" rx="1"
-                    transform="translate(526 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2259" data-name="Rectangle 2259" width="12" height="2" rx="1"
-                    transform="translate(526 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2317" data-name="Rectangle 2317" width="12" height="2" rx="1"
-                    transform="translate(526 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2211" data-name="Rectangle 2211" width="12" height="2" rx="1"
-                    transform="translate(472 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2295" data-name="Rectangle 2295" width="12" height="2" rx="1"
-                    transform="translate(472 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2250" data-name="Rectangle 2250" width="12" height="2" rx="1"
-                    transform="translate(472 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2296" data-name="Rectangle 2296" width="12" height="2" rx="1"
-                    transform="translate(472 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2227" data-name="Rectangle 2227" width="12" height="2" rx="1"
-                    transform="translate(472 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2297" data-name="Rectangle 2297" width="12" height="2" rx="1"
-                    transform="translate(472 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2251" data-name="Rectangle 2251" width="12" height="2" rx="1"
-                    transform="translate(472 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2298" data-name="Rectangle 2298" width="12" height="2" rx="1"
-                    transform="translate(472 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2221" data-name="Rectangle 2221" width="12" height="2" rx="1"
-                    transform="translate(580 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2318" data-name="Rectangle 2318" width="12" height="2" rx="1"
-                    transform="translate(580 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2264" data-name="Rectangle 2264" width="12" height="2" rx="1"
-                    transform="translate(580 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2319" data-name="Rectangle 2319" width="12" height="2" rx="1"
-                    transform="translate(580 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2236" data-name="Rectangle 2236" width="12" height="2" rx="1"
-                    transform="translate(580 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2320" data-name="Rectangle 2320" width="12" height="2" rx="1"
-                    transform="translate(580 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2265" data-name="Rectangle 2265" width="12" height="2" rx="1"
-                    transform="translate(580 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2321" data-name="Rectangle 2321" width="12" height="2" rx="1"
-                    transform="translate(580 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2207" data-name="Rectangle 2207" width="12" height="2" rx="1"
-                    transform="translate(396 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2270" data-name="Rectangle 2270" width="12" height="2" rx="1"
-                    transform="translate(396 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2239" data-name="Rectangle 2239" width="12" height="2" rx="1"
-                    transform="translate(396 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2283" data-name="Rectangle 2283" width="12" height="2" rx="1"
-                    transform="translate(396 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2224" data-name="Rectangle 2224" width="12" height="2" rx="1"
-                    transform="translate(396 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2275" data-name="Rectangle 2275" width="12" height="2" rx="1"
-                    transform="translate(396 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2244" data-name="Rectangle 2244" width="12" height="2" rx="1"
-                    transform="translate(396 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2299" data-name="Rectangle 2299" width="12" height="2" rx="1"
-                    transform="translate(396 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2215" data-name="Rectangle 2215" width="12" height="2" rx="1"
-                    transform="translate(504 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2300" data-name="Rectangle 2300" width="12" height="2" rx="1"
-                    transform="translate(504 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2252" data-name="Rectangle 2252" width="12" height="2" rx="1"
-                    transform="translate(504 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2301" data-name="Rectangle 2301" width="12" height="2" rx="1"
-                    transform="translate(504 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2228" data-name="Rectangle 2228" width="12" height="2" rx="1"
-                    transform="translate(504 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2302" data-name="Rectangle 2302" width="12" height="2" rx="1"
-                    transform="translate(504 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2253" data-name="Rectangle 2253" width="12" height="2" rx="1"
-                    transform="translate(504 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2303" data-name="Rectangle 2303" width="12" height="2" rx="1"
-                    transform="translate(504 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2212" data-name="Rectangle 2212" width="12" height="2" rx="1"
-                    transform="translate(450 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2284" data-name="Rectangle 2284" width="12" height="2" rx="1"
-                    transform="translate(450 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2245" data-name="Rectangle 2245" width="12" height="2" rx="1"
-                    transform="translate(450 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2285" data-name="Rectangle 2285" width="12" height="2" rx="1"
-                    transform="translate(450 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2229" data-name="Rectangle 2229" width="12" height="2" rx="1"
-                    transform="translate(450 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2286" data-name="Rectangle 2286" width="12" height="2" rx="1"
-                    transform="translate(450 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2246" data-name="Rectangle 2246" width="12" height="2" rx="1"
-                    transform="translate(450 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2304" data-name="Rectangle 2304" width="12" height="2" rx="1"
-                    transform="translate(450 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2218" data-name="Rectangle 2218" width="12" height="2" rx="1"
-                    transform="translate(558 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2322" data-name="Rectangle 2322" width="12" height="2" rx="1"
-                    transform="translate(558 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2266" data-name="Rectangle 2266" width="12" height="2" rx="1"
-                    transform="translate(558 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2323" data-name="Rectangle 2323" width="12" height="2" rx="1"
-                    transform="translate(558 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2234" data-name="Rectangle 2234" width="12" height="2" rx="1"
-                    transform="translate(558 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2324" data-name="Rectangle 2324" width="12" height="2" rx="1"
-                    transform="translate(558 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2267" data-name="Rectangle 2267" width="12" height="2" rx="1"
-                    transform="translate(558 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2325" data-name="Rectangle 2325" width="12" height="2" rx="1"
-                    transform="translate(558 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2208" data-name="Rectangle 2208" width="12" height="2" rx="1"
-                    transform="translate(423 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2276" data-name="Rectangle 2276" width="12" height="2" rx="1"
-                    transform="translate(423 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2240" data-name="Rectangle 2240" width="12" height="2" rx="1"
-                    transform="translate(423 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2287" data-name="Rectangle 2287" width="12" height="2" rx="1"
-                    transform="translate(423 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2225" data-name="Rectangle 2225" width="12" height="2" rx="1"
-                    transform="translate(423 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2277" data-name="Rectangle 2277" width="12" height="2" rx="1"
-                    transform="translate(423 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2247" data-name="Rectangle 2247" width="12" height="2" rx="1"
-                    transform="translate(423 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2305" data-name="Rectangle 2305" width="12" height="2" rx="1"
-                    transform="translate(423 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2216" data-name="Rectangle 2216" width="12" height="2" rx="1"
-                    transform="translate(531 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2326" data-name="Rectangle 2326" width="12" height="2" rx="1"
-                    transform="translate(531 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2260" data-name="Rectangle 2260" width="12" height="2" rx="1"
-                    transform="translate(531 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2327" data-name="Rectangle 2327" width="12" height="2" rx="1"
-                    transform="translate(531 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2235" data-name="Rectangle 2235" width="12" height="2" rx="1"
-                    transform="translate(531 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2328" data-name="Rectangle 2328" width="12" height="2" rx="1"
-                    transform="translate(531 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2261" data-name="Rectangle 2261" width="12" height="2" rx="1"
-                    transform="translate(531 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2329" data-name="Rectangle 2329" width="12" height="2" rx="1"
-                    transform="translate(531 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2213" data-name="Rectangle 2213" width="12" height="2" rx="1"
-                    transform="translate(477 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2306" data-name="Rectangle 2306" width="12" height="2" rx="1"
-                    transform="translate(477 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2254" data-name="Rectangle 2254" width="12" height="2" rx="1"
-                    transform="translate(477 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2307" data-name="Rectangle 2307" width="12" height="2" rx="1"
-                    transform="translate(477 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2230" data-name="Rectangle 2230" width="12" height="2" rx="1"
-                    transform="translate(477 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2308" data-name="Rectangle 2308" width="12" height="2" rx="1"
-                    transform="translate(477 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2255" data-name="Rectangle 2255" width="12" height="2" rx="1"
-                    transform="translate(477 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2309" data-name="Rectangle 2309" width="12" height="2" rx="1"
-                    transform="translate(477 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2220" data-name="Rectangle 2220" width="12" height="2" rx="1"
-                    transform="translate(585 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2330" data-name="Rectangle 2330" width="12" height="2" rx="1"
-                    transform="translate(585 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2268" data-name="Rectangle 2268" width="12" height="2" rx="1"
-                    transform="translate(585 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2331" data-name="Rectangle 2331" width="12" height="2" rx="1"
-                    transform="translate(585 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2237" data-name="Rectangle 2237" width="12" height="2" rx="1"
-                    transform="translate(585 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2332" data-name="Rectangle 2332" width="12" height="2" rx="1"
-                    transform="translate(585 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2269" data-name="Rectangle 2269" width="12" height="2" rx="1"
-                    transform="translate(585 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2333" data-name="Rectangle 2333" width="12" height="2" rx="1"
-                    transform="translate(585 1588) rotate(-180)" fill="#282f49" />
-            </g>
-        </svg>
-    </div>
-    
-</section>
+              <p class="text-gray-600 dark:text-gray-400 text-lg max-w-lg animate-fade-up animate-delay-100">
+                Je conçois des infrastructures cloud scalables et automatise les déploiements pour des applications performantes et résilientes.
+              </p>
 
-
-<section id="about" class="py-0 py-sm-5">
-    <div class="container bg-transparent">
-        <h3 class="text-center bg-transparent">À propos</h3>
-        <div class="bg-transparent row justify-content-center px-3 py-5">
-            
-            <div class="col-sm-12 col-md-8 col-lg-4 mb-5 mb-sm-0 mb-md-5 mb-lg-0 d-none d-sm-none d-md-block">
-                <div class="image d-flex px-5">
-                    <img src="/images/boukary_dev2.jpg" class="img-thumbnail mx-auto rounded-circle" alt="">
-                </div>
-            </div>
-            
-            <div class="col-sm-12 col-md-12 col-lg-8 content">
-                <p>Je suis un développeur fullstack spécialisé en NodeJS(AdonisJS, NuxtJS, NextJS) et Spring Boot.</p>
-<p>Titulaire d’un Baccalauréat série C obtenu au <strong>Lycée Scientifique National de Bobo-Dioulasso</strong>, je poursuis actuellement mes études en <strong>Sciences Informatiques Appliquées</strong>.</p>
-
-
-                
-                Mes stack quotidiennes :
-                <ul>
-                    
-                    <li>NodeJS</li>
-                    
-                    <li>Flutter</li>
-                    
-                    <li>Spring Boot</li>
-                    
-                    <li>NuxtJS</li>
-                    
-                    <li>NextJS</li>
-                    
-                    <li>Django</li>
-                    
-                    <li>PostgreSQL</li>
-                    
-                    <li>Firebase</li>
-                    
-                    <li>Docker / Kubernetes</li>
-                    
-                    <li>AWS VPC / EC2</li>
-                    
-                    <li>R2</li>
-                    
-                    <li>MikroTik</li>
-                    
-                </ul>
-                
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="experience" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Experience</h3>
-        <div class="row justify-content-center">
-            <div class="col-sm-12 col-md-8 col-lg-8 py-5">
-                <div class="experience-container px-3 pt-2">
-                    <ul class="nav nav-pills mb-3 bg-transparent primary-font" id="pills-tab" role="tablist">
-                        
-                        
-                        <li class="nav-item px-1 bg-transparent" role="presentation">
-                            <div 
-                                class="nav-link active bg-transparent" 
-                                aria-selected="true" 
-                                role="tab" 
-                                data-bs-toggle="pill"
-                                id='UVATIS-LLC-2023---2025-tab'
-                                data-bs-target='#pills-UVATIS-LLC-2023---2025'
-                                aria-controls='UVATIS-LLC-2023---2025' 
-                            >
-                                UVATIS LLC
-                            </div>
-                        </li>
-                        
-                        
-                        
-                        <li class="nav-item px-1 bg-transparent" role="presentation">
-                            <div 
-                                class="nav-link bg-transparent" 
-                                aria-selected="true" 
-                                role="tab" 
-                                data-bs-toggle="pill"
-                                id='Freelance-2025---Aujourd’hui-tab'
-                                data-bs-target='#pills-Freelance-2025---Aujourd’hui' 
-                                aria-controls='Freelance-2025---Aujourd’hui'
-                            >
-                                Freelance
-                            </div>
-                        </li>
-                        
-                        
-                    </ul>
-                    <div class="tab-content pb-5 pt-2 bg-transparent primary-font" id="pills-tabContent">
-                        
-                        
-                        <div 
-                            class="tab-pane fade show active bg-transparent" 
-                            role="tabpanel"
-                            id='pills-UVATIS-LLC-2023---2025'
-                            aria-labelledby='pills-UVATIS-LLC-2023---2025-tab'
-                        >
-                            <div>
-                                <span class="h4">Full Stack developer</span>
-                                <small>-</small>
-                                <a href="https://uvatis.com" target="_blank">UVATIS LLC</a>
-                                <div class="pb-1">
-                                    <small>2023 - 2025</small>
-                                    
-                                    <span class="p-2">
-                                        <span 
-                                            style="cursor: pointer;" 
-                                            data-bs-toggle="tooltip" 
-                                            data-bs-placement="top" 
-                                            data-bs-original-title=Working&#32;as&#32;a&#32;Full&#32;Stack&#32;developer&#32;at&#32;UVATIS&#32;LLC
-                                        >
-                                            <i class="fas fa-info-circle fa-xs"></i>
-                                        </span>
-                                    </span>
-                                    
-                                </div>
-
-                                
-                            </div>
-
-                            <p>Développement et gestion de plateformes web et mobiles :</p>
-<ul>
-<li>Conception et implémentation de backends robustes avec AdonisJS et Django.</li>
-<li>Intégration de bases de données relationnelles (PostgreSQL, SQLite).</li>
-<li>Déploiement d’applications sur serveurs VPS avec Docker et Nginx.</li>
-<li>Mise en place de tunnels VPN, gestion de routeurs MikroTik via API.</li>
-<li>Gestion de projet, rédaction de documentation technique et automatisation de processus CI/CD.</li>
-</ul>
-                        </div>
-                        
-                        
-                        
-                        <div 
-                            class="tab-pane fade bg-transparent" 
-                            role="tabpanel"
-                            id='pills-Freelance-2025---Aujourd’hui'
-                            aria-labelledby='pills-Freelance-2025---Aujourd’hui-tab'
-                        >
-                            <div>
-                                <span class="h4">Développeur Freelance Full Stack</span>
-                                <small>-</small>
-                                <a href="" target="_blank">Freelance</a>
-                                
-                                <div class="pb-1">
-                                    <small>2025 - Aujourd’hui</small>
-                                    
-                                    <span class="p-2">
-                                        <span 
-                                            style="cursor: pointer;" 
-                                            data-bs-toggle="tooltip" 
-                                            data-bs-placement="top" 
-                                            data-bs-original-title=Worked&#32;as&#32;a&#32;Développeur&#32;Freelance&#32;Full&#32;Stack&#32;at&#32;Freelance
-                                        > 
-                                            <i class="fas fa-info-circle fa-xs"></i>
-                                        </span>
-                                    </span>
-                                    
-                                </div>
-                                
-                                
-                            </div>
-
-                            <div class="pt-2">
-                                <p>Intervention sur divers projets numériques pour des clients variés :</p>
-<ul>
-<li>Création de sites e-commerce avec AdonisJS, Vue.js ou Next.js.</li>
-<li>Développement d’applications mobiles avec Flutter.</li>
-<li>Intégration de solutions de paiement (Ligdicash, CinetPay, Stripe, etc.).</li>
-<li>Mise en place de services backend sécurisés avec authentification avancée.</li>
-<li>Déploiement cloud (VPS, Cloudflare R2, AWS S3).</li>
-<li>Automatisation de déploiements avec GitHub Actions et Docker.</li>
-<li>Conseil technique et accompagnement dans la structuration de projets (MVC et Hexagonal).</li>
-</ul>
-                            </div>
-                        </div>
-                        
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
-<section id="projects" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Quelques projets</h3>
-        <div class="row justify-content-center px-3 px-md-5">
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Fasomaths">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/fasomaths.png" alt="Fasomaths">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">AdonisJS</span>
-                            
-                            <span class="badge badge-secondary">Flutter</span>
-                            
-                            <span class="badge badge-secondary">PostgreSQL / Redis</span>
-                            
-                            <span class="badge badge-secondary">NuxtJS</span>
-                            
-                            <span class="badge badge-secondary">Cloudflare R2 / CDN</span>
-                            
-                            <span class="badge badge-secondary">Ligdicash</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Fasomaths</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Application mobile éducative pour les élèves de Terminale au Burkina Faso, avec exercices corrigés, épreuves et assistance IA.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://fasomaths.uvatis.com/download/android" target="_blank">
-                                <i class="fab fa-google"></i>
-                            </a>
-                        </span>
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://fasomaths.uvatis.com/download/ios" target="_blank">
-                                <i class="fab fa-apple"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://fasomaths.uvatis.com" target="_blank">
-                                Site officiel
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Auto-Pro">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/autopro.png" alt="Auto-Pro">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">AdonisJS</span>
-                            
-                            <span class="badge badge-secondary">Flutter</span>
-                            
-                            <span class="badge badge-secondary">PostgreSQL</span>
-                            
-                            <span class="badge badge-secondary">Inertia avec VueJS</span>
-                            
-                            <span class="badge badge-secondary">Agentic &#43; Gemini</span>
-                            
-                            <span class="badge badge-secondary">Cloudflare R2 / CDN</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Auto-Pro</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Application e-commerce de pièces détachées automobiles avec moteur de recherche intelligent, gestion offline et interface Flutter responsive.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://play.google.com/store/apps/details?id=com.uvatis.auto" target="_blank">
-                                <i class="fab fa-google"></i>
-                            </a>
-                        </span>
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://apps.apple.com/us/app/auto-pro/id6744563969" target="_blank">
-                                <i class="fab fa-apple"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://auto-pro.uvatis.com/" target="_blank">
-                                Version web
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Unet (En cours)">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/unet.png" alt="Unet (En cours)">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">AdonisJS</span>
-                            
-                            <span class="badge badge-secondary">Django</span>
-                            
-                            <span class="badge badge-secondary">NuxtJS</span>
-                            
-                            <span class="badge badge-secondary">PostgreSQL / Redis</span>
-                            
-                            <span class="badge badge-secondary">MikroTik API</span>
-                            
-                            <span class="badge badge-secondary">AWS EC2 / VPC / S3</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Unet (En cours)</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Plateforme SaaS de gestion de routeurs MikroTik à distance via VPN, avec fonctionnalités de hotspot, tickets, monitoring à l&#39;aide de l&#39;API MikroTik.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://www.uvatis.net/" target="_blank">
-                                Site vitrine
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Stockify">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/stockify.png" alt="Stockify">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Django</span>
-                            
-                            <span class="badge badge-secondary">Bootstrap</span>
-                            
-                            <span class="badge badge-secondary">Charts.js</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Stockify</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Application web de gestion de stock intuitive avec statistiques, gestion d’inventaire, mouvements et interface responsive.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://github.com/BoubakarPI/stockify.boukary.dev" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://github.com/BoubakarPI/stockify.boukary.dev" target="_blank">
-                                Démo
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Sino Express">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/sinoexpress.png" alt="Sino Express">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">NextJS</span>
-                            
-                            <span class="badge badge-secondary">TailwindCSS</span>
-                            
-                            <span class="badge badge-secondary">Storybook</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Sino Express</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Plateforme d’accompagnement pour les étudiants souhaitant obtenir une bourse d’études en Chine, et sourcing de professionnels voulant importer depuis la Chine.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://sinoexpress.uvatis.com/" target="_blank">
-                                Site officiel
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="QBC-PLUS">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/qbcplus.png" alt="QBC-PLUS">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">AdonisJS</span>
-                            
-                            <span class="badge badge-secondary">Inertia &#43; VueJS</span>
-                            
-                            <span class="badge badge-secondary">PostgreSQL &#43; Redis</span>
-                            
-                            <span class="badge badge-secondary">Ligdicash</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">QBC-PLUS</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Extension web d&#39;une boutique physique de quincaillerie mettant à la disposition des clients tous les articles présents physiquement .
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://www.qbcplus.net" target="_blank">
-                                Version web
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="LSNB-BF.org">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/lsnb.png" alt="LSNB-BF.org">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Odoo</span>
-                            
-                            <span class="badge badge-secondary">Python</span>
-                            
-                            <span class="badge badge-secondary">PostgreSQL</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">LSNB-BF.org</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Site officiel du Lycée Scientifique National de Bobo-Dioulasso. Développé avec Odoo et modules Python personnalisés.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://www.lsnb-bf.org" target="_blank">
-                                Site officiel
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            
-        </div>
-    </div>
-</section>
-
-<section id="achievements" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Certifications &amp; Formations</h3>
-        <div class="px-0 px-md-5 px-lg-5">
-            <div class="row justify-content-center px-3 px-md-5 px-lg-5">
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <a class="card my-3 h-100 p-3" href="https://www.udemy.com/certificate/UC-99532e20-daa6-4ff8-afb5-18c5fe8cab77/" title="JavaScript complet avec HTML5 et CSS3 – De zéro à expert (2025)" target="_blank">
-                        
-                            <div class="card-head">
-                                <img class="card-img-top" src="/images/achievement.jpg">
-                            </div>
-                        
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">JavaScript complet avec HTML5 et CSS3 – De zéro à expert (2025)</h5>
-                            <div class="card-text secondary-font">
-                                Formation approfondie sur le développement web moderne, incluant les bases du HTML/CSS jusqu’à la maîtrise complète de JavaScript.
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <a class="card my-3 h-100 p-3" href="https://www.udemy.com/certificate/UC-9a58f52e-be0b-4718-8fe5-6bd42e550cd1/" title="Certificat de Formation ReactJS" target="_blank">
-                        
-                            <div class="card-head">
-                                <img class="card-img-top" src="/images/achievement.jpg">
-                            </div>
-                        
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Certificat de Formation ReactJS</h5>
-                            <div class="card-text secondary-font">
-                                Maîtrise de ReactJS, hooks, composants fonctionnels, et intégration d’API REST avec un projet complet en fin de parcours.
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <a class="card my-3 h-100 p-3" href="https://www.udemy.com/certificate/UC-0574fe32-5bd2-4728-9389-ee44a64ed114/" title="Python pour le Machine Learning" target="_blank">
-                        
-                            <div class="card-head">
-                                <img class="card-img-top" src="/images/achievement.jpg">
-                            </div>
-                        
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Python pour le Machine Learning</h5>
-                            <div class="card-text secondary-font">
-                                Formation orientée IA, incluant les bases de la data science, les algorithmes supervisés et non supervisés, et projets pratiques avec Scikit-learn.
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <a class="card my-3 h-100 p-3" href="https://www.udemy.com/certificate/UC-aa6003a6-94fe-43cd-babe-b1fefd08a45a/" title="Fondamentaux des services financiers" target="_blank">
-                        
-                            <div class="card-head">
-                                <img class="card-img-top" src="/images/achievement.jpg">
-                            </div>
-                        
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Fondamentaux des services financiers</h5>
-                            <div class="card-text secondary-font">
-                                Introduction complète au fonctionnement des systèmes financiers, marchés, produits bancaires et réglementation du secteur.
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                
-                
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="contact" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Me contacter</h3>
-        <div class="px-0 px-md-5 px-lg-5">
-            <div class="row justify-content-center px-md-5">
-                <div class="col-md-8 py-3">
-                    <div class="text-center">
-                        Je suis toujours ouvert aux échanges, que ce soit pour une collaboration, un projet freelance ou simplement discuter tech.
-                    </div>
-                    
-                    <div class="text-center pt-3">
-                        <a 
-                            href='
-                                    mailto:boukary.diallo@uvatis.com
-                                  '
-                            target="_blank"
-                            class="btn"
-                        >
-                            M’écrire
-                        </a>
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="contact-form-status"></div>
-</section>
-
-
-<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
-  <symbol id="check-circle-fill" viewBox="0 0 16 16">
-    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-  </symbol>
-  <symbol id="info-fill" viewBox="0 0 16 16">
-    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
-  </symbol>
-  <symbol id="exclamation-triangle-fill" viewBox="0 0 16 16">
-    <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
-  </symbol>
-</svg>
-
-  </div><footer>
-    
- 
-
-<div class="text-center pt-2">
-    
-    <span class="px-1">
-        <a href="https://github.com/BoubakarPI" aria-label="github">
-            <svg xmlns="http://www.w3.org/2000/svg" width="2.7em" height="2.7em" viewBox="0 0 1792 1792">
-                <path id="footer-socialNetworks-github-svg-path"
-                    d="M522 1352q-8 9-20-3-13-11-4-19 8-9 20 3 12 11 4 19zm-42-61q9 12 0 19-8 6-17-7t0-18q9-7 17 6zm-61-60q-5 7-13 2-10-5-7-12 3-5 13-2 10 5 7 12zm31 34q-6 7-16-3-9-11-2-16 6-6 16 3 9 11 2 16zm129 112q-4 12-19 6-17-4-13-15t19-7q16 5 13 16zm63 5q0 11-16 11-17 2-17-11 0-11 16-11 17-2 17 11zm58-10q2 10-14 14t-18-8 14-15q16-2 18 9zm964-956v960q0 119-84.5 203.5t-203.5 84.5h-224q-16 0-24.5-1t-19.5-5-16-14.5-5-27.5v-239q0-97-52-142 57-6 102.5-18t94-39 81-66.5 53-105 20.5-150.5q0-121-79-206 37-91-8-204-28-9-81 11t-92 44l-38 24q-93-26-192-26t-192 26q-16-11-42.5-27t-83.5-38.5-86-13.5q-44 113-7 204-79 85-79 206 0 85 20.5 150t52.5 105 80.5 67 94 39 102.5 18q-40 36-49 103-21 10-45 15t-57 5-65.5-21.5-55.5-62.5q-19-32-48.5-52t-49.5-24l-20-3q-21 0-29 4.5t-5 11.5 9 14 13 12l7 5q22 10 43.5 38t31.5 51l10 23q13 38 44 61.5t67 30 69.5 7 55.5-3.5l23-4q0 38 .5 103t.5 68q0 22-11 33.5t-22 13-33 1.5h-224q-119 0-203.5-84.5t-84.5-203.5v-960q0-119 84.5-203.5t203.5-84.5h960q119 0 203.5 84.5t84.5 203.5z" />
-
-                <metadata>
-                    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-                        xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-                        <rdf:Description about="https://iconscout.com/legal#licenses"
-                            dc:title="Github, Online, Project, Hosting, Square"
-                            dc:description="Github, Online, Project, Hosting, Square" dc:publisher="Iconscout"
-                            dc:date="2016-12-14" dc:format="image/svg+xml" dc:language="en">
-                            <dc:creator>
-                                <rdf:Bag>
-                                    <rdf:li>Font Awesome</rdf:li>
-                                </rdf:Bag>
-                            </dc:creator>
-                        </rdf:Description>
-                    </rdf:RDF>
-                </metadata>
-            </svg>
-        </a>
-    </span>
-    
-
-    
-    <span class="px-1">
-        <a href="https://linkedin.com/in/boubakarpi" aria-label="linkedin">
-            <svg xmlns="http://www.w3.org/2000/svg" width='2.4em' height='2.4em' fill="#fff" aria-label="LinkedIn"
-                viewBox="0 0 512 512">
-                <rect width="512" height="512" fill="#0077b5" rx="15%" />
-                <circle cx="142" cy="138" r="37" />
-                <path stroke="#fff" stroke-width="66" d="M244 194v198M142 194v198" />
-                <path d="M276 282c0-20 13-40 36-40 24 0 33 18 33 45v105h66V279c0-61-32-89-76-89-34 0-51 19-59 32" />
-            </svg>
-        </a>
-    </span>
-    
-
-    
-
-    
-
-    
-</div><div class="container py-4">
-    <div class="row justify-content-center">
-        <div class="col-md-4 text-center">
-            
-                <div class="pb-2">
-                    <a href="http://localhost:1313/" title="Boukary DIALLO | Portfolio">
-                        <img alt="Footer logo" src="/boukarydev.png"
-                            height="40px" width="40px">
-                    </a>
-                </div>
-            
-            &copy; 2025  Tous droits reservés
-            <div class="text-secondary">
-                Fait avec
-                <span class="text-danger">
-                    &#10084;
-                </span>
-                par
-                <a href="https://github.com/BoubakarPI" target="_blank"
-                    title="Modifié par Boukary Dev">
-                    Boukary Dev
+              <div class="flex flex-wrap gap-4 animate-fade-up animate-delay-200">
+                <a href="https://cal.com/boukarydev" target="_blank" class="btn-primary px-6 py-3 rounded-lg font-medium inline-flex items-center gap-2">
+                  <i class="fas fa-calendar-alt"></i>
+                  Réserver un call
                 </a>
+                <a href="#contact" class="btn-outline px-6 py-3 rounded-lg font-medium inline-flex items-center gap-2">
+                  <i class="fas fa-envelope"></i>
+                  Me contacter
+                </a>
+              </div>
+
+              <div class="flex gap-3 pt-4 animate-fade-up animate-delay-300">
+                <a href="https://github.com/BoukaryDIALLO" target="_blank" class="social-link" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/BoukaryDiallo/" target="_blank" class="social-link" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://x.com/BoubakarPI" target="_blank" class="social-link" aria-label="Twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </div>
             </div>
+          </div>
+
+          <!-- Image -->
+          <div class="order-1 lg:order-2 flex justify-center lg:justify-end animate-fade-up">
+            <div class="relative">
+              <div class="profile-image w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-2xl">
+                <img src="images/boukary_dev1.jpg" alt="Boukary DIALLO" class="w-full h-full object-cover">
+              </div>
+              <!-- Decorative -->
+              <div class="absolute -z-10 top-4 left-4 w-full h-full rounded-2xl border-2 border-primary/30"></div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+          <!-- Image -->
+          <div class="lg:col-span-5 reveal">
+            <div class="profile-image rounded-2xl overflow-hidden aspect-[3/4] max-w-sm mx-auto lg:mx-0">
+              <img src="https://cdn.boukary.dev/Boukary_DIALLO_Black.jpg" alt="Boukary DIALLO" class="w-full h-full object-cover object-top">
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="lg:col-span-7 reveal">
+            <span class="number-indicator">01.</span>
+            <h2 class="section-title font-display text-3xl text-gray-900 dark:text-white mt-2 mb-8">
+              À propos
+            </h2>
+
+            <div class="space-y-4 text-gray-600 dark:text-gray-400 mb-8">
+              <p>
+                Passionné par l'automatisation et les infrastructures cloud, je conçois et déploie des solutions robustes pour accompagner les entreprises dans leur transformation digitale.
+              </p>
+              <p>
+                Mon expertise couvre l'ensemble du cycle DevOps : de la conception d'architectures cloud à la mise en place de pipelines CI/CD, en passant par l'orchestration de conteneurs et le monitoring.
+              </p>
+            </div>
+
+            <div class="mb-8">
+              <h3 class="font-medium text-gray-900 dark:text-white mb-4">Domaines d'expertise</h3>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  Architecture cloud (AWS, Hetzner)
+                </li>
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  Containerisation (Docker, K8s)
+                </li>
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  CI/CD (GitHub Actions, GitLab)
+                </li>
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  IaC (Terraform, Ansible)
+                </li>
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  Monitoring & Observabilité
+                </li>
+                <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <i class="fas fa-chevron-right text-primary text-xs"></i>
+                  Réseaux (MikroTik, VPN)
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="font-medium text-gray-900 dark:text-white mb-4">Stack technique</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="skill-tag"><i class="fab fa-node-js mr-2"></i>AdonisJS</span>
+                <span class="skill-tag"><i class="fab fa-vuejs mr-2"></i>VueJS</span>
+                <span class="skill-tag"><i class="fab fa-docker mr-2"></i>Docker</span>
+                <span class="skill-tag">Kubernetes</span>
+                <span class="skill-tag">Terraform</span>
+                <span class="skill-tag">Ansible</span>
+                <span class="skill-tag"><i class="fab fa-aws mr-2"></i>AWS</span>
+                <span class="skill-tag">GitHub Actions</span>
+                <span class="skill-tag">Nginx</span>
+                <span class="skill-tag">Traefik</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">Redis</span>
+                <span class="skill-tag"><i class="fab fa-linux mr-2"></i>Linux</span>
+                <span class="skill-tag">MikroTik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="py-20 bg-gray-50 dark:bg-gray-900/30">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-3xl mx-auto">
+          <div class="text-center mb-12 reveal">
+            <span class="number-indicator">02.</span>
+            <h2 class="section-title font-display text-3xl text-gray-900 dark:text-white mt-2 mx-auto">
+              Expérience
+            </h2>
+          </div>
+
+          <div class="timeline reveal">
+            <!-- UVATIS -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="card rounded-xl p-6">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 class="font-display text-xl text-gray-900 dark:text-white">CTO & DevOps Lead</h3>
+                    <a href="https://uvatis.com" target="_blank" class="text-primary hover:underline">UVATIS LLC</a>
+                  </div>
+                  <span class="text-sm text-gray-500 mt-1 md:mt-0">2023 - Aujourd'hui</span>
+                </div>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-400 text-sm">
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Infrastructures cloud multi-tenant sur AWS et Hetzner
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Orchestration Docker avec Traefik en reverse proxy
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Configuration VPN et gestion réseau MikroTik RouterOS
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Pipelines CI/CD avec GitHub Actions
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Monitoring avec Prometheus et Grafana
+                  </li>
+                </ul>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="tag">Docker</span>
+                  <span class="tag">AWS</span>
+                  <span class="tag">MikroTik</span>
+                  <span class="tag">CI/CD</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cortexia -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="card rounded-xl p-6">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 class="font-display text-xl text-gray-900 dark:text-white">Développeur Mobile</h3>
+                    <a href="https://cortexiabf.com" target="_blank" class="text-primary hover:underline">Cortexia BF</a>
+                  </div>
+                  <span class="text-sm text-gray-500 mt-1 md:mt-0">Juil - Sept 2025</span>
+                </div>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-400 text-sm">
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Conception d'une app mobile Flutter pour enrôlement d'utilisateurs avec données biométriques (reconnaissance faciale et empreinte digitale)
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Mise en place d'une API en FastAPI pour la vérification de correspondance faciale avec FAISS
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Mise en place de services backend
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    CI/CD avec GitHub Actions, Docker sur Hetzner
+                  </li>
+                </ul>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="tag">Flutter</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">FAISS</span>
+                  <span class="tag">Docker</span>
+                  <span class="tag">GitHub Actions</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slimat -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="card rounded-xl p-6">
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 class="font-display text-xl text-gray-900 dark:text-white">Développeur Full Stack</h3>
+                    <a href="https://slimatgroup.com" target="_blank" class="text-primary hover:underline">Slimat Sarl</a>
+                  </div>
+                  <span class="text-sm text-gray-500 mt-1 md:mt-0">Oct 2025 - Aujourd'hui</span>
+                </div>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-400 text-sm">
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Développement et maintenance de backends avec AdonisJS v6
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Création d'applications mobiles multiplateformes avec Flutter
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Implémentation d'API internes, gestion d'authentification et intégration de services tiers
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Travail sur des projets connexes (outils internes, dashboards, automatisations)
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                    Déploiement et intégration continue sur serveurs Linux (CI/CD, Docker)
+                  </li>
+                </ul>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="tag">AdonisJS</span>
+                  <span class="tag">Flutter</span>
+                  <span class="tag">Docker</span>
+                  <span class="tag">CI/CD</span>
+                  <span class="tag">Linux</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-12 reveal">
+          <span class="number-indicator">03.</span>
+          <h2 class="section-title font-display text-3xl text-gray-900 dark:text-white mt-2 mx-auto">
+            Projets
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 mt-6 max-w-2xl mx-auto">
+            Une sélection de projets que j'ai développés et déployés
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Unet -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/unet.png" alt="Unet">
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 mb-2">
+                  <h3 class="font-display text-lg text-gray-900 dark:text-white">Unet</h3>
+                </div>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Plateforme SaaS multitenant de gestion de routeurs MikroTik à distance via VPN, avec hotspot, tickets et monitoring.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">AdonisJS</span>
+                  <span class="tag">NuxtJS</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">MikroTik API</span>
+                  <span class="tag">Hetzner</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <a href="https://status.uvatis.com" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                    Status cluster <i class="fas fa-arrow-right text-xs"></i>
+                  </a>
+                  <a href="https://www.uvatis.net/" target="_blank" class="text-gray-500 text-sm hover:underline">
+                    Site vitrine
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AB Auto -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/autopro.png" alt="AB Auto">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">AB Auto</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Application e-commerce de pièces détachées automobiles avec moteur de recherche intelligent et interface Flutter.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">AdonisJS</span>
+                  <span class="tag">Flutter</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Cloudflare R2</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <a href="https://www.abauto.pro/" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                    Version web <i class="fas fa-arrow-right text-xs"></i>
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.uvatis.auto" target="_blank" class="text-gray-500 text-sm hover:underline">
+                    <i class="fab fa-google-play"></i>
+                  </a>
+                  <a href="https://apps.apple.com/us/app/auto-pro/id6744563969" target="_blank" class="text-gray-500 text-sm hover:underline">
+                    <i class="fab fa-app-store"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fasomaths -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/fasomaths.png" alt="Fasomaths">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">Fasomaths</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Application mobile éducative pour les élèves de Terminale au Burkina Faso, avec exercices corrigés et assistance IA.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">AdonisJS</span>
+                  <span class="tag">Flutter</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Redis</span>
+                  <span class="tag">Cloudflare</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <a href="https://fasomaths.uvatis.com" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                    Site officiel <i class="fas fa-arrow-right text-xs"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- QBC-PLUS -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/qbcplus.png" alt="QBC-PLUS">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">QBC-PLUS</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Extension web d'une boutique physique de quincaillerie avec paiement mobile Ligdicash. Déployé sur VPS.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">AdonisJS</span>
+                  <span class="tag">Inertia + Vue</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Ligdicash</span>
+                </div>
+                <a href="https://www.qbcplus.net" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                  Version web <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sino Express -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/sinoexpress.png" alt="Sino Express">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">Sino Express</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Plateforme d'accompagnement pour étudiants souhaitant obtenir une bourse en Chine et sourcing pour importateurs.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">NextJS</span>
+                  <span class="tag">TailwindCSS</span>
+                  <span class="tag">Storybook</span>
+                </div>
+                <a href="https://www.sinoexpress-et-academie.fr/" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                  Site officiel <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stockify -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/stockify.png" alt="Stockify">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">Stockify</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Application web de gestion de stock avec statistiques, gestion d'inventaire et interface responsive.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">Django</span>
+                  <span class="tag">Bootstrap</span>
+                  <span class="tag">Charts.js</span>
+                </div>
+                <a href="https://github.com/BoubakarPI/stockify.boukary.dev" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                  Code source <i class="fab fa-github text-xs ml-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- LSNB -->
+          <div class="reveal">
+            <div class="project-card card card-hover h-full">
+              <div class="project-image">
+                <img src="images/projects/lsnb.png" alt="LSNB-BF">
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">LSNB-BF.org</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                  Site officiel du Lycée Scientifique National de Bobo-Dioulasso. Développé avec Odoo et modules Python personnalisés.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">Odoo</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">PostgreSQL</span>
+                </div>
+                <a href="https://lsnb.odoo.com" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
+                  Site officiel <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- More Projects CTA -->
+          <div class="reveal">
+            <div class="card card-hover h-full flex flex-col items-center justify-center p-8 text-center min-h-[300px]">
+              <div class="w-16 h-16 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center mb-4">
+                <i class="fab fa-github text-2xl text-primary"></i>
+              </div>
+              <h3 class="font-display text-lg text-gray-900 dark:text-white mb-2">Plus de projets</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                Découvrez mes autres projets et contributions open source
+              </p>
+              <a href="https://github.com/BoukaryDIALLO" target="_blank" class="btn-outline px-5 py-2 rounded-lg text-sm">
+                Voir mon GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="py-20 bg-gray-50 dark:bg-gray-900/30">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-12 reveal">
+          <span class="number-indicator">04.</span>
+          <h2 class="section-title font-display text-3xl text-gray-900 dark:text-white mt-2 mx-auto">
+            Certifications
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <!-- Certifications obtenues -->
+          <div class="reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-6 flex items-center gap-2">
+              <i class="fas fa-certificate text-primary"></i>
+              Obtenues
+            </h3>
+            <div class="space-y-4">
+              <a href="https://www.udemy.com/certificate/UC-99532e20-daa6-4ff8-afb5-18c5fe8cab77/" target="_blank" class="cert-card block hover:bg-gray-50 dark:hover:bg-gray-800/50 -ml-4 pl-4 py-2 rounded-r transition-colors">
+                <h4 class="font-medium text-gray-900 dark:text-white">JavaScript complet avec HTML5 et CSS3</h4>
+                <p class="text-sm text-gray-500">Udemy <i class="fas fa-external-link-alt text-xs ml-1"></i></p>
+              </a>
+              <a href="https://www.udemy.com/certificate/UC-9a58f52e-be0b-4718-8fe5-6bd42e550cd1/" target="_blank" class="cert-card block hover:bg-gray-50 dark:hover:bg-gray-800/50 -ml-4 pl-4 py-2 rounded-r transition-colors">
+                <h4 class="font-medium text-gray-900 dark:text-white">Certificat de Formation ReactJS</h4>
+                <p class="text-sm text-gray-500">Udemy <i class="fas fa-external-link-alt text-xs ml-1"></i></p>
+              </a>
+              <a href="https://www.udemy.com/certificate/UC-0574fe32-5bd2-4728-9389-ee44a64ed114/" target="_blank" class="cert-card block hover:bg-gray-50 dark:hover:bg-gray-800/50 -ml-4 pl-4 py-2 rounded-r transition-colors">
+                <h4 class="font-medium text-gray-900 dark:text-white">Python pour le Machine Learning</h4>
+                <p class="text-sm text-gray-500">Udemy <i class="fas fa-external-link-alt text-xs ml-1"></i></p>
+              </a>
+              <a href="https://www.udemy.com/certificate/UC-aa6003a6-94fe-43cd-babe-b1fefd08a45a/" target="_blank" class="cert-card block hover:bg-gray-50 dark:hover:bg-gray-800/50 -ml-4 pl-4 py-2 rounded-r transition-colors">
+                <h4 class="font-medium text-gray-900 dark:text-white">Fondamentaux des services financiers</h4>
+                <p class="text-sm text-gray-500">Udemy <i class="fas fa-external-link-alt text-xs ml-1"></i></p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Certifications en cours -->
+          <div class="reveal">
+            <h3 class="font-display text-lg text-gray-500 mb-6 flex items-center gap-2">
+              <i class="fas fa-spinner"></i>
+              En cours
+            </h3>
+            <div class="space-y-6">
+              <div class="card rounded-lg p-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center flex-shrink-0">
+                    <i class="fab fa-aws text-orange-500"></i>
+                  </div>
+                  <div class="flex-1">
+                    <h4 class="font-medium text-gray-900 dark:text-white">AWS Solutions Architect</h4>
+                    <p class="text-xs text-gray-500 mb-2">Amazon Web Services</p>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 60%"></div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-1">60%</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card rounded-lg p-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-dharmachakra text-blue-500"></i>
+                  </div>
+                  <div class="flex-1">
+                    <h4 class="font-medium text-gray-900 dark:text-white">Kubernetes Administrator (CKA)</h4>
+                    <p class="text-xs text-gray-500 mb-2">CNCF</p>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 30%"></div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-1">30%</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card rounded-lg p-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-code-branch text-purple-500"></i>
+                  </div>
+                  <div class="flex-1">
+                    <h4 class="font-medium text-gray-900 dark:text-white">Terraform Associate</h4>
+                    <p class="text-xs text-gray-500 mb-2">HashiCorp</p>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 10%"></div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-1">Planifié</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-2xl mx-auto text-center reveal">
+          <span class="number-indicator">05.</span>
+          <h2 class="font-display text-3xl text-gray-900 dark:text-white mt-2 mb-6">
+            Travaillons ensemble
+          </h2>
+
+          <p class="text-gray-600 dark:text-gray-400 mb-4">
+            Je suis ouvert aux opportunités en <span class="text-primary font-medium">DevOps</span>,
+            <span class="text-primary font-medium">Cloud Engineering</span> et
+            <span class="text-primary font-medium">Platform Engineering</span>.
+          </p>
+
+          <p class="text-gray-600 dark:text-gray-400 mb-8">
+            Que vous ayez besoin d'aide pour mettre en place une infrastructure cloud, automatiser vos déploiements ou optimiser vos pipelines CI/CD, je serais ravi d'en discuter.
+          </p>
+
+          <a href="mailto:hello@boukary.dev" class="btn-primary px-8 py-4 rounded-lg font-medium inline-flex items-center gap-2 text-lg">
+            <i class="fas fa-envelope"></i>
+            hello@boukary.dev
+          </a>
+
+          <div class="flex justify-center gap-4 mt-8">
+            <a href="https://github.com/BoukaryDIALLO" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github text-xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/BoukaryDiallo/" target="_blank" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="https://x.com/BoubakarPI" target="_blank" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter text-xl"></i>
+            </a>
+            <a href="https://cal.com/boukarydev" target="_blank" class="social-link" aria-label="Calendrier">
+              <i class="fas fa-calendar-alt text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-8 border-t border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <p>Conçu et développé par Boukary DIALLO</p>
+        <p>© 2025 Tous droits réservés</p>
+      </div>
     </div>
-</div>
-</footer><script src="/bootstrap-5/js/bootstrap.bundle.min.js"></script>
-<script>
-    if (document.body.className.includes("dark")) {
-        document.body.classList.remove('dark');
-        localStorage.setItem("pref-theme", 'light');
-    }
-</script>
+  </footer>
 
-
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
-    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-        return new bootstrap.Tooltip(tooltipTriggerEl)
-    })
-
-</script>
-
-
-
-
-
-
-
-
-
-
-
-
-  <section id="search-content" class="py-2">
-    <div class="container" id="search-results"></div>
-  </section>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
