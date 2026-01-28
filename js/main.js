@@ -1,6 +1,6 @@
-/* ==========================================================================
+/*
    Main JavaScript - Boukary DIALLO Portfolio
-   ========================================================================== */
+   */
 
 document.addEventListener('DOMContentLoaded', function() {
   initThemeToggle();
@@ -10,9 +10,9 @@ document.addEventListener('DOMContentLoaded', function() {
   initSmoothScroll();
 });
 
-/* ==========================================================================
+/*
    Theme Toggle
-   ========================================================================== */
+   */
 function initThemeToggle() {
   const themeToggle = document.getElementById('theme-toggle');
   const themeToggleMobile = document.getElementById('theme-toggle-mobile');
@@ -52,9 +52,9 @@ function initThemeToggle() {
   });
 }
 
-/* ==========================================================================
+/* 
    Mobile Menu
-   ========================================================================== */
+*/
 function initMobileMenu() {
   const menuButton = document.getElementById('mobile-menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -81,9 +81,9 @@ function initMobileMenu() {
   }
 }
 
-/* ==========================================================================
+/* 
    Header Scroll
-   ========================================================================== */
+*/
 function initHeaderScroll() {
   const header = document.getElementById('header');
 
@@ -94,9 +94,9 @@ function initHeaderScroll() {
   }
 }
 
-/* ==========================================================================
+/*
    Scroll Reveal
-   ========================================================================== */
+*/
 function initScrollReveal() {
   const reveals = document.querySelectorAll('.reveal');
 
@@ -115,9 +115,9 @@ function initScrollReveal() {
   window.addEventListener('scroll', checkReveal);
 }
 
-/* ==========================================================================
+/*
    Smooth Scroll
-   ========================================================================== */
+*/
 function initSmoothScroll() {
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', function(e) {
