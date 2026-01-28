@@ -1,8 +1,4 @@
 User-agent: *
-/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill                               
-  ⎿  Successfully added marketplace: ui-ux-pro-max-skill                                     
-                                                                                             
-❯ /plugin marketplace add anthropics/claude-code                                             
-  ⎿  Successfully added marketplace: claude-code-plugins                                     
-                                                                                             
-❯ /plugin install frontend-design@anthropics-claude-code                          
+Allow: /
+
+Sitemap: https://www.boukary.dev/sitemap.xml
