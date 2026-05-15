@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QBC-PLUS — Extension web d'une quincaillerie physique mettant l'ensemble du catalogue à disposition des clients en ligne.">
+  <meta name="author" content="Boukary DIALLO">
+  <meta property="og:title" content="QBC-PLUS | Boukary DIALLO">
+  <meta property="og:description" content="Extension web e-commerce d'une quincaillerie physique avec paiement mobile.">
+  <meta property="og:type" content="article">
+  <title>QBC-PLUS | Boukary DIALLO</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: { primary: '#2d5a45' },
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            display: ['Alata', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+</head>
+<body class="min-h-screen antialiased">
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="/" class="font-display text-xl">
+          <span class="text-primary">Boukary</span><span class="text-gray-800 dark:text-white">Dev</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/#about" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">À propos</a>
+          <a href="/#experience" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Expérience</a>
+          <a href="/#projects" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Projets</a>
+          <a href="/#certifications" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Certifications</a>
+          <a href="/#contact" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Contact</a>
+          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+        </nav>
+        <div class="md:hidden flex items-center gap-2">
+          <button id="theme-toggle-mobile" class="p-2" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+          <button id="mobile-menu-button" class="p-2" aria-label="Menu">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu md:hidden">
+        <nav class="flex flex-col gap-4 pt-4 pb-2">
+          <a href="/#about" class="text-gray-600 dark:text-gray-400 hover:text-primary">À propos</a>
+          <a href="/#experience" class="text-gray-600 dark:text-gray-400 hover:text-primary">Expérience</a>
+          <a href="/#projects" class="text-gray-600 dark:text-gray-400 hover:text-primary">Projets</a>
+          <a href="/#certifications" class="text-gray-600 dark:text-gray-400 hover:text-primary">Certifications</a>
+          <a href="/#contact" class="text-gray-600 dark:text-gray-400 hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-16">
+    <div class="max-w-5xl mx-auto px-6">
+
+      <a href="/#projects" class="inline-flex items-center gap-2 text-primary hover:underline text-sm mb-8">
+        <i class="fas fa-arrow-left"></i> Retour aux projets
+      </a>
+
+      <section class="mb-10 animate-fade-up">
+        <p class="text-primary font-medium mb-2">Janvier 2023</p>
+        <h1 class="font-display text-4xl md:text-5xl text-gray-900 dark:text-white mb-4">QBC-PLUS</h1>
+        <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl leading-relaxed">
+          Extension web d'une quincaillerie physique permettant d'exposer l'ensemble du
+          catalogue en ligne et de proposer une expérience d'achat moderne, avec
+          paiement mobile intégré.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-6">
+          <a href="https://www.qbcplus.net" target="_blank" rel="noopener" class="btn-primary px-5 py-2.5 rounded-lg font-medium inline-flex items-center gap-2">
+            <i class="fas fa-external-link-alt"></i> Version web
+          </a>
+        </div>
+      </section>
+
+      <div class="card rounded-2xl overflow-hidden mb-12 reveal">
+        <img src="/images/projects/qbcplus.png" alt="Aperçu de la boutique QBC-PLUS" class="w-full h-auto">
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-2 space-y-10">
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Contexte</h2>
+            <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p>
+                Une quincaillerie locale disposait d'un catalogue riche, mais seulement
+                accessible en boutique. QBC-PLUS a été conçu pour rendre l'ensemble de
+                ce catalogue disponible en ligne et permettre la commande à distance.
+              </p>
+              <p>
+                Le projet inclut l'intégration d'un paiement mobile via Ligdicash, adapté
+                aux usages locaux, pour finaliser une commande sans carte bancaire.
+              </p>
+            </div>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Fonctionnalités clés</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Catalogue produits structuré par catégories et sous-catégories.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Recherche et filtres pour retrouver rapidement un article.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Panier, commandes, suivi de statut côté client.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Paiement mobile via Ligdicash (Orange Money, Moov Money).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Back-office pour la gestion des produits, stocks et commandes.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Approche technique</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Backend AdonisJS exposant une API et servant l'application via Inertia.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Front rendu côté serveur avec Vue.js (Inertia.js).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Base PostgreSQL pour les produits, commandes et utilisateurs.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Intégration de la passerelle de paiement Ligdicash.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Déploiement sur VPS avec reverse proxy et TLS automatisé.</span>
+              </li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="space-y-6">
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Informations</h3>
+            <dl class="space-y-4 text-sm">
+              <div>
+                <dt class="text-gray-500 mb-1">Rôle</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Développement full-stack</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Période</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Janvier 2023</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Type</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Extension e-commerce</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Secteur</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Quincaillerie</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Stack technique</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag">AdonisJS</span>
+              <span class="tag">Inertia.js</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Ligdicash</span>
+              <span class="tag">VPS</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <nav class="border-t border-gray-200 dark:border-gray-800 mt-16 pt-8 flex flex-col sm:flex-row justify-between gap-6">
+        <a href="/projects/fasomaths/" class="group">
+          <p class="text-sm text-gray-500 mb-1"><i class="fas fa-arrow-left text-xs mr-1"></i> Projet précédent</p>
+          <p class="font-display text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors">Fasomaths</p>
+        </a>
+        <span></span>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="py-8 border-t border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <p>Conçu et développé par Boukary DIALLO</p>
+        <p>© 2026 Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boukary DIALLO, Développeur Full-Stack</title>
+  <meta name="description" content="CV de Boukary DIALLO, Développeur Full-Stack basé à Ouagadougou, Burkina Faso.">
+  <meta name="author" content="Boukary DIALLO">
+
+  <style>
+    /* =========================================================
+       CV ATS-FRIENDLY
+       - Mono-colonne
+       - Polices système universelles
+       - Hiérarchie sémantique h1 > h2 > h3
+       - Aucune image, aucune icône : tout est texte sélectionnable
+       - Imprimable proprement en A4
+       ========================================================= */
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --text: #1a1a1a;
+      --text-soft: #4a4a4a;
+      --accent: #1f3a5f;
+      --rule: #d0d4da;
+      --bg: #ffffff;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Calibri", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.35;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 42px;
+    }
+
+    /* --- En-tête : nom + contacts en texte simple --- */
+    header {
+      margin-bottom: 10px;
+      padding-bottom: 9px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    h1 {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .job-title {
+      font-size: 12pt;
+      font-weight: 600;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      font-size: 10.5pt;
+      color: var(--text-soft);
+      line-height: 1.7;
+      font-style: normal;
+    }
+
+    .contact span {
+      white-space: nowrap;
+    }
+
+    .contact span + span::before {
+      content: "  •  ";
+      color: var(--rule);
+    }
+
+    .contact a {
+      color: var(--text-soft);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- Sections --- */
+    section {
+      margin-top: 10px;
+    }
+
+    h2 {
+      font-size: 11.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .summary {
+      font-size: 10.5pt;
+      text-align: justify;
+      color: var(--text);
+    }
+
+    /* Entrées : titre + sous-titre + date sur lignes séparées
+       (parsing ATS optimal) */
+    .entry {
+      margin-bottom: 8px;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .entry-link {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+    }
+
+    .entry-link a {
+      color: var(--text-soft);
+      text-decoration: none;
+    }
+
+    .entry-link a:hover {
+      text-decoration: underline;
+    }
+
+    .company {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 1px;
+    }
+
+    .meta {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .entry ul {
+      margin-left: 18px;
+      margin-top: 2px;
+    }
+
+    .entry li {
+      margin-bottom: 2px;
+    }
+
+    .contact-ref {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+      margin-top: 3px;
+    }
+
+    /* Compétences en texte plat */
+    .skills-group {
+      margin-bottom: 5px;
+    }
+
+    .skills-label {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .lang-line {
+      margin-bottom: 4px;
+    }
+
+    .lang-name {
+      font-weight: 700;
+    }
+
+    /* --- Impression / PDF --- */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+
+      a {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      /* Garder le titre de section avec son contenu (pas d'orphelin) */
+      h2 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      /* Ne jamais couper une entrée au milieu */
+      .entry {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      /* Classe utilitaire : forcer un saut de page avant cet élément */
+      .page-break-before {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      /* Classe utilitaire : garder ensemble (anti-coupure) */
+      .keep-together {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+
+    /* @page : les marges s'appliquent à CHAQUE page,
+       ce qui garantit un espace en haut même sur la page 2. */
+    @page {
+      size: A4;
+      margin: 20mm 14mm 14mm 14mm;
+    }
+
+    /* La toute première page peut avoir moins de marge haute
+       (le bloc nom + titre fait déjà respirer). */
+    @page :first {
+      margin-top: 12mm;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       EN-TÊTE
+       ============================================================ -->
+  <header>
+    <h1>Boukary DIALLO</h1>
+    <p class="job-title">Développeur Full-Stack</p>
+
+    <address class="contact">
+      <span>Ouagadougou, Burkina Faso</span>
+      <span>+226 74 50 54 93</span>
+      <span><a href="mailto:hello@boukarydiallo.com">hello@boukarydiallo.com</a></span>
+      <span><a href="https://www.boukarydiallo.com">www.boukarydiallo.com</a></span>
+      <span><a href="https://linkedin.com/in/BoukaryDiallo">linkedin.com/in/BoukaryDiallo</a></span>
+      <span><a href="https://github.com/BoukaryDiallo">github.com/BoukaryDiallo</a></span>
+    </address>
+  </header>
+
+  <!-- ============================================================
+       PROFIL
+       ============================================================ -->
+  <section>
+    <h2>Profil</h2>
+    <p class="summary">
+      Développeur full-stack spécialisé dans la conception et le développement
+      d'applications web et mobiles, en autonomie ou pour des clients. Habitué aux
+      architectures structurées (N-tiers, hexagonale), je produis du code maintenable,
+      performant et adapté aux besoins. Curieux et en apprentissage continu, j'améliore
+      constamment mes pratiques pour livrer des solutions fiables et évolutives.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       EXPÉRIENCE PROFESSIONNELLE
+       ============================================================ -->
+  <section>
+    <h2>Expérience professionnelle</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur Full-Stack</h3>
+      </div>
+      <p class="company">SLIMAT SARL, Ouagadougou, Burkina Faso</p>
+      <p class="meta">Octobre 2025 à aujourd'hui</p>
+      <ul>
+        <li>Réalisation de projets internes et de prototypes de bout en bout (backend, frontend, mobile).</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur mobile</h3>
+      </div>
+      <p class="company">Cortexia LLC, Québec, Canada (à distance)</p>
+      <p class="meta">Juillet 2025 à octobre 2025</p>
+      <ul>
+        <li>Mise en place d'une API FastAPI pour la vérification de correspondance faciale avec FAISS.</li>
+        <li>Conception d'une application mobile d'enrôlement biométrique (reconnaissance faciale et empreinte digitale).</li>
+      </ul>
+      <p class="contact-ref">Référent : Dr Arthur Sawadogo, +1 (581) 899-1011.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur Full-Stack</h3>
+      </div>
+      <p class="company">UVATIS LLC, Ouagadougou, Burkina Faso</p>
+      <p class="meta">Mars 2022 à mai 2026</p>
+      <ul>
+        <li>Conception et implémentation de backends sous AdonisJS et Laravel.</li>
+        <li>Mise en œuvre de bases de données relationnelles (PostgreSQL avec CNPG, SQLite) et NoSQL (Firebase).</li>
+      </ul>
+      <p class="contact-ref">Référent : Romaric Anicet Tenkodogo, +226 58 61 69 34.</p>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       PROJETS
+       Chaque projet pointe vers la page dédiée sur boukarydiallo.com.
+       URL visible en texte plat (best practice ATS).
+       ============================================================ -->
+  <section>
+    <h2>Projets</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Unet</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/unet">boukarydiallo.com/projects/unet</a></span>
+      </div>
+      <p class="company">Plateforme SaaS cloud-native</p>
+      <p class="meta">Janvier 2026</p>
+      <ul>
+        <li>Gestion centralisée d'infrastructures réseau MikroTik combinée à une plateforme e-commerce, déployée sur Kubernetes.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>AB Auto</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/ab-auto">boukarydiallo.com/projects/ab-auto</a></span>
+      </div>
+      <p class="company">Application e-commerce</p>
+      <p class="meta">Juin 2025</p>
+      <ul>
+        <li>Application mobile et web de vente de pièces détachées automobiles avec moteur de recherche dédié.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Sino Express</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/sino-express">boukarydiallo.com/projects/sino-express</a></span>
+      </div>
+      <p class="company">Plateforme d'accompagnement</p>
+      <p class="meta">Janvier 2025</p>
+      <ul>
+        <li>Accompagnement d'étudiants pour l'obtention de bourses d'études en Chine et sourcing professionnel pour l'import.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Fasomaths</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/fasomaths">boukarydiallo.com/projects/fasomaths</a></span>
+      </div>
+      <p class="company">Application mobile éducative</p>
+      <p class="meta">Décembre 2024</p>
+      <ul>
+        <li>Application destinée aux élèves de Terminale : exercices, épreuves et assistance par intelligence artificielle.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>QBC-PLUS</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/qbc-plus">boukarydiallo.com/projects/qbc-plus</a></span>
+      </div>
+      <p class="company">Extension e-commerce</p>
+      <p class="meta">Janvier 2023</p>
+      <ul>
+        <li>Extension web d'une quincaillerie physique pour mettre l'ensemble du catalogue à disposition des clients.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       COMPÉTENCES TECHNIQUES
+
+       Pour forcer un saut de page AVANT cette section, ajoute
+       la classe `page-break-before` sur la balise <section>.
+       Exemple :
+         <section class="page-break-before">
+
+       Idem disponible pour : .keep-together (à appliquer sur un
+       conteneur qui ne doit jamais être coupé).
+       ============================================================ -->
+  <section>
+    <h2>Compétences techniques</h2>
+
+    <p class="skills-group">
+      <span class="skills-label">Langages :</span>
+      JavaScript, TypeScript, Python, PHP, Dart.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Frameworks back-end :</span>
+      AdonisJS, Laravel, FastAPI.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Frameworks front-end et mobile :</span>
+      Vue.js, React, Flutter.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Bases de données :</span>
+      PostgreSQL (CloudNativePG, haute disponibilité), SQLite, Firebase.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">DevOps et infrastructure :</span>
+      Docker, Kubernetes, Terraform, Ansible, Traefik, Cloudflare R2, AWS S3.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Architecture :</span>
+      N-tiers, architecture hexagonale, API REST, microservices.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       FORMATION
+       ============================================================ -->
+  <section>
+    <h2>Formation</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Licence</h3>
+      </div>
+      <p class="company">IFOAD, Université Joseph Ki-Zerbo, Ouagadougou (à distance)</p>
+      <p class="meta">Depuis octobre 2023</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Baccalauréat C, série scientifique</h3>
+      </div>
+      <p class="company">Lycée Scientifique National, Bobo-Dioulasso, Burkina Faso</p>
+      <p class="meta">Octobre 2020 à juillet 2023</p>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       LANGUES
+       ============================================================ -->
+  <section>
+    <h2>Langues</h2>
+    <p class="lang-line"><span class="lang-name">Français</span> : langue maternelle.</p>
+    <p class="lang-line"><span class="lang-name">Anglais</span> : niveau intermédiaire (B1).</p>
+  </section>
+
+</body>
+</html>

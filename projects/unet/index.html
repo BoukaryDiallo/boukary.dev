@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unet — Plateforme SaaS cloud-native multi-tenant de gestion d'infrastructures réseau MikroTik et d'exploitation e-commerce, déployée sur Kubernetes.">
+  <meta name="author" content="Boukary DIALLO">
+  <meta property="og:title" content="Unet | Boukary DIALLO">
+  <meta property="og:description" content="Plateforme SaaS cloud-native multi-tenant déployée sur Kubernetes — MikroTik, e-commerce, PostgreSQL HA.">
+  <meta property="og:type" content="article">
+  <title>Unet | Boukary DIALLO</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: { primary: '#2d5a45' },
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            display: ['Alata', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+</head>
+<body class="min-h-screen antialiased">
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="/" class="font-display text-xl">
+          <span class="text-primary">Boukary</span><span class="text-gray-800 dark:text-white">Dev</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/#about" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">À propos</a>
+          <a href="/#experience" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Expérience</a>
+          <a href="/#projects" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Projets</a>
+          <a href="/#certifications" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Certifications</a>
+          <a href="/#contact" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Contact</a>
+          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+        </nav>
+        <div class="md:hidden flex items-center gap-2">
+          <button id="theme-toggle-mobile" class="p-2" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+          <button id="mobile-menu-button" class="p-2" aria-label="Menu">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu md:hidden">
+        <nav class="flex flex-col gap-4 pt-4 pb-2">
+          <a href="/#about" class="text-gray-600 dark:text-gray-400 hover:text-primary">À propos</a>
+          <a href="/#experience" class="text-gray-600 dark:text-gray-400 hover:text-primary">Expérience</a>
+          <a href="/#projects" class="text-gray-600 dark:text-gray-400 hover:text-primary">Projets</a>
+          <a href="/#certifications" class="text-gray-600 dark:text-gray-400 hover:text-primary">Certifications</a>
+          <a href="/#contact" class="text-gray-600 dark:text-gray-400 hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-16">
+    <div class="max-w-5xl mx-auto px-6">
+
+      <a href="/#projects" class="inline-flex items-center gap-2 text-primary hover:underline text-sm mb-8">
+        <i class="fas fa-arrow-left"></i> Retour aux projets
+      </a>
+
+      <section class="mb-10 animate-fade-up">
+        <p class="text-primary font-medium mb-2">Janvier 2026 — Projet phare</p>
+        <h1 class="font-display text-4xl md:text-5xl text-gray-900 dark:text-white mb-4">Unet</h1>
+        <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl leading-relaxed">
+          Plateforme SaaS cloud-native qui permet à chaque client d'ouvrir sa propre
+          boutique en ligne — avec son sous-domaine et son portail dédié — et de gérer,
+          sur la même infrastructure, son réseau MikroTik. Une logique proche de Shopify
+          pour les produits physiques et de Chariow pour les produits digitaux, déployée
+          sur Kubernetes.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-6">
+          <a href="https://unet.uvatis.com" target="_blank" rel="noopener" class="btn-primary px-5 py-2.5 rounded-lg font-medium inline-flex items-center gap-2">
+            <i class="fas fa-external-link-alt"></i> Plateforme
+          </a>
+          <a href="https://status.uvatis.com" target="_blank" rel="noopener" class="btn-outline px-5 py-2.5 rounded-lg font-medium inline-flex items-center gap-2">
+            <i class="fas fa-chart-line"></i> Status cluster
+          </a>
+        </div>
+      </section>
+
+      <div class="card rounded-2xl overflow-hidden mb-12 reveal">
+        <img src="/images/projects/unet.png" alt="Aperçu de la plateforme Unet" class="w-full h-auto">
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-2 space-y-10">
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Contexte</h2>
+            <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p>
+                Unet est pensé comme un Shopify (produits physiques) couplé à un Chariow
+                (produits digitaux), opéré en SaaS. Chaque client crée son compte, choisit
+                un sous-domaine et obtient en quelques minutes une boutique en ligne
+                complète avec son propre portail d'administration.
+              </p>
+              <p>
+                À cette logique e-commerce s'ajoute un volet réseau : pour les clients qui
+                exploitent des équipements MikroTik (FAI, hotspots, opérateurs locaux),
+                Unet centralise aussi la gestion à distance de leur infrastructure depuis
+                le même portail.
+              </p>
+              <p>
+                L'objectif : une seule plateforme multi-tenant capable de provisionner un
+                nouveau client, sa boutique, son sous-domaine et — si besoin — ses
+                équipements en minutes, sans intervention manuelle sur l'infrastructure.
+              </p>
+            </div>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Boutiques en ligne</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Chaque boutique est exposée sur son propre sous-domaine
+                  (<span class="font-mono text-sm">maboutique.unet.boutique</span>) avec TLS automatique.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Portail d'administration dédié par boutique : catalogue, stock,
+                  commandes, clients, statistiques.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Support des produits physiques (gestion de stock, livraison) et
+                  digitaux (livraison automatique par e-mail / lien sécurisé).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Thèmes de vitrine personnalisables (logo, couleurs, mise en page).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Paiements intégrés (mobile money, carte) et webhooks de commande.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Support du domaine personnalisé pour les boutiques qui souhaitent
+                  utiliser leur propre nom de domaine.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Volet réseau MikroTik</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Gestion centralisée d'équipements MikroTik à distance via API et VPN.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Hotspot, tickets d'accès et facturation intégrés pour chaque tenant.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Monitoring temps réel des routeurs et de leur disponibilité.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Isolation stricte des données par tenant (multi-tenant logique et réseau).</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Architecture &amp; infrastructure</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Déploiement sur cluster Kubernetes pour une orchestration scalable.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Bases PostgreSQL en haute disponibilité avec l'opérateur CloudNativePG (CNPG).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Reverse proxy Traefik avec routage dynamique par sous-domaine
+                  (<span class="font-mono text-sm">*.unet.boutique</span>) et provisionnement
+                  automatique des certificats TLS — y compris pour les domaines
+                  personnalisés des boutiques.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Stockage objet sur Cloudflare R2 pour les assets et fichiers tenants.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Infrastructure provisionnée par code via Terraform et Ansible.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Backend AdonisJS, frontend Nuxt, API REST documentée.</span>
+              </li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="space-y-6">
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Informations</h3>
+            <dl class="space-y-4 text-sm">
+              <div>
+                <dt class="text-gray-500 mb-1">Rôle</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Conception &amp; développement full-stack, infrastructure</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Période</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Janvier 2026</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Contexte</dt>
+                <dd class="text-gray-800 dark:text-gray-200">UVATIS LLC</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Type</dt>
+                <dd class="text-gray-800 dark:text-gray-200">SaaS multi-tenant — e-commerce &amp; réseau</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Stack technique</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag">Kubernetes</span>
+              <span class="tag">AdonisJS</span>
+              <span class="tag">NuxtJS</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">CloudNativePG</span>
+              <span class="tag">Traefik</span>
+              <span class="tag">Cloudflare R2</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">Ansible</span>
+              <span class="tag">MikroTik API</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <nav class="border-t border-gray-200 dark:border-gray-800 mt-16 pt-8 flex flex-col sm:flex-row justify-between gap-6">
+        <span></span>
+        <a href="/projects/ab-auto/" class="text-right group">
+          <p class="text-sm text-gray-500 mb-1">Projet suivant <i class="fas fa-arrow-right text-xs ml-1"></i></p>
+          <p class="font-display text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors">AB Auto</p>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="py-8 border-t border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <p>Conçu et développé par Boukary DIALLO</p>
+        <p>© 2026 Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

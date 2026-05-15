@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AB Auto — Application mobile et web de vente de pièces détachées automobiles avec moteur de recherche dédié.">
+  <meta name="author" content="Boukary DIALLO">
+  <meta property="og:title" content="AB Auto | Boukary DIALLO">
+  <meta property="og:description" content="Application e-commerce mobile et web de pièces détachées automobiles avec moteur de recherche dédié.">
+  <meta property="og:type" content="article">
+  <title>AB Auto | Boukary DIALLO</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: { primary: '#2d5a45' },
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            display: ['Alata', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+</head>
+<body class="min-h-screen antialiased">
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="/" class="font-display text-xl">
+          <span class="text-primary">Boukary</span><span class="text-gray-800 dark:text-white">Dev</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/#about" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">À propos</a>
+          <a href="/#experience" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Expérience</a>
+          <a href="/#projects" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Projets</a>
+          <a href="/#certifications" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Certifications</a>
+          <a href="/#contact" class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors">Contact</a>
+          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+        </nav>
+        <div class="md:hidden flex items-center gap-2">
+          <button id="theme-toggle-mobile" class="p-2" aria-label="Toggle theme">
+            <i class="fas fa-sun icon-sun hidden"></i>
+            <i class="fas fa-moon icon-moon"></i>
+          </button>
+          <button id="mobile-menu-button" class="p-2" aria-label="Menu">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu md:hidden">
+        <nav class="flex flex-col gap-4 pt-4 pb-2">
+          <a href="/#about" class="text-gray-600 dark:text-gray-400 hover:text-primary">À propos</a>
+          <a href="/#experience" class="text-gray-600 dark:text-gray-400 hover:text-primary">Expérience</a>
+          <a href="/#projects" class="text-gray-600 dark:text-gray-400 hover:text-primary">Projets</a>
+          <a href="/#certifications" class="text-gray-600 dark:text-gray-400 hover:text-primary">Certifications</a>
+          <a href="/#contact" class="text-gray-600 dark:text-gray-400 hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-16">
+    <div class="max-w-5xl mx-auto px-6">
+
+      <a href="/#projects" class="inline-flex items-center gap-2 text-primary hover:underline text-sm mb-8">
+        <i class="fas fa-arrow-left"></i> Retour aux projets
+      </a>
+
+      <section class="mb-10 animate-fade-up">
+        <p class="text-primary font-medium mb-2">Juin 2025</p>
+        <h1 class="font-display text-4xl md:text-5xl text-gray-900 dark:text-white mb-4">AB Auto</h1>
+        <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl leading-relaxed">
+          Application e-commerce mobile et web dédiée à la vente de pièces détachées
+          automobiles, équipée d'un moteur de recherche pensé pour des références
+          techniques précises.
+        </p>
+      </section>
+
+      <div class="grid lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-2 space-y-10">
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Contexte</h2>
+            <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p>
+                Le marché des pièces détachées repose sur des références très spécifiques
+                (marque, modèle, année, motorisation). Une recherche e-commerce classique
+                ne suffit pas : il faut pouvoir combiner ces critères pour retrouver la
+                pièce exacte.
+              </p>
+              <p>
+                AB Auto répond à ce besoin avec une expérience d'achat unifiée sur mobile
+                et sur le web, et un moteur de recherche conçu pour ce domaine.
+              </p>
+            </div>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Fonctionnalités clés</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Catalogue structuré par véhicule, catégorie et compatibilité.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Moteur de recherche dédié aux pièces détachées (filtres techniques).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Panier et passage de commande sur mobile et web.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Espace administrateur pour la gestion du catalogue et des commandes.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Authentification et historique client unifiés entre les plateformes.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="reveal">
+            <h2 class="font-display text-2xl text-gray-900 dark:text-white mb-4">Architecture</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>API REST centrale partagée entre l'application mobile et le front web.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Backend AdonisJS, base PostgreSQL relationnelle.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Application mobile Flutter (Android &amp; iOS), interface web côté client.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-chevron-right text-primary text-xs mt-1.5"></i>
+                <span>Déploiement conteneurisé avec Docker, reverse proxy Traefik.</span>
+              </li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="space-y-6">
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Informations</h3>
+            <dl class="space-y-4 text-sm">
+              <div>
+                <dt class="text-gray-500 mb-1">Rôle</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Développement full-stack &amp; mobile</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Période</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Juin 2025</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Type</dt>
+                <dd class="text-gray-800 dark:text-gray-200">E-commerce mobile &amp; web</dd>
+              </div>
+              <div>
+                <dt class="text-gray-500 mb-1">Secteur</dt>
+                <dd class="text-gray-800 dark:text-gray-200">Pièces détachées automobiles</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card rounded-xl p-6 reveal">
+            <h3 class="font-display text-lg text-gray-900 dark:text-white mb-4">Stack technique</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag">AdonisJS</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Traefik</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <nav class="border-t border-gray-200 dark:border-gray-800 mt-16 pt-8 flex flex-col sm:flex-row justify-between gap-6">
+        <a href="/projects/unet/" class="group">
+          <p class="text-sm text-gray-500 mb-1"><i class="fas fa-arrow-left text-xs mr-1"></i> Projet précédent</p>
+          <p class="font-display text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors">Unet</p>
+        </a>
+        <a href="/projects/sino-express/" class="text-right group">
+          <p class="text-sm text-gray-500 mb-1">Projet suivant <i class="fas fa-arrow-right text-xs ml-1"></i></p>
+          <p class="font-display text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors">Sino Express</p>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="py-8 border-t border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <p>Conçu et développé par Boukary DIALLO</p>
+        <p>© 2026 Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

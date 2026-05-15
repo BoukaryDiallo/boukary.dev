@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', function() {
   initHeaderScroll();
   initScrollReveal();
   initSmoothScroll();
+  initClickableCards();
 });
 
 /*
@@ -113,6 +114,28 @@ function initScrollReveal() {
 
   checkReveal();
   window.addEventListener('scroll', checkReveal);
+}
+
+/*
+   Clickable Cards (data-detail-url)
+*/
+function initClickableCards() {
+  document.querySelectorAll('[data-detail-url]').forEach(card => {
+    const url = card.getAttribute('data-detail-url');
+
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a, button')) return;
+      window.location.href = url;
+    });
+
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        if (e.target.closest('a, button')) return;
+        e.preventDefault();
+        window.location.href = url;
+      }
+    });
+  });
 }
 
 /*

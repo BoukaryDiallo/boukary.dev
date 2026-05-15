@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boukary DIALLO, Ingénieur DevOps & Cloud</title>
+  <meta name="description" content="CV de Boukary DIALLO, Ingénieur DevOps & Cloud basé à Ouagadougou, Burkina Faso.">
+  <meta name="author" content="Boukary DIALLO">
+
+  <style>
+    /* =========================================================
+       CV ATS-FRIENDLY (variante DevOps)
+       - Mono-colonne
+       - Polices système universelles
+       - Hiérarchie sémantique h1 > h2 > h3
+       - Aucune image, aucune icône : tout est texte sélectionnable
+       - Imprimable proprement en A4
+       ========================================================= */
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --text: #1a1a1a;
+      --text-soft: #4a4a4a;
+      --accent: #1f3a5f;
+      --rule: #d0d4da;
+      --bg: #ffffff;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Calibri", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.35;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 42px;
+    }
+
+    /* --- En-tête --- */
+    header {
+      margin-bottom: 10px;
+      padding-bottom: 9px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    h1 {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .job-title {
+      font-size: 12pt;
+      font-weight: 600;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      font-size: 10.5pt;
+      color: var(--text-soft);
+      line-height: 1.7;
+      font-style: normal;
+    }
+
+    .contact span {
+      white-space: nowrap;
+    }
+
+    .contact span + span::before {
+      content: "  •  ";
+      color: var(--rule);
+    }
+
+    .contact a {
+      color: var(--text-soft);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- Sections --- */
+    section {
+      margin-top: 10px;
+    }
+
+    h2 {
+      font-size: 11.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .summary {
+      font-size: 10.5pt;
+      text-align: justify;
+      color: var(--text);
+    }
+
+    /* Entrées */
+    .entry {
+      margin-bottom: 8px;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .entry-link {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+    }
+
+    .entry-link a {
+      color: var(--text-soft);
+      text-decoration: none;
+    }
+
+    .entry-link a:hover {
+      text-decoration: underline;
+    }
+
+    .company {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 1px;
+    }
+
+    .meta {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .entry ul {
+      margin-left: 18px;
+      margin-top: 2px;
+    }
+
+    .entry li {
+      margin-bottom: 2px;
+    }
+
+    .contact-ref {
+      font-size: 9.5pt;
+      color: var(--text-soft);
+      margin-top: 3px;
+    }
+
+    /* Compétences */
+    .skills-group {
+      margin-bottom: 5px;
+    }
+
+    .skills-label {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .lang-line {
+      margin-bottom: 4px;
+    }
+
+    .lang-name {
+      font-weight: 700;
+    }
+
+    /* Format compact pour projets secondaires */
+    .entry-compact {
+      margin-bottom: 5px;
+      page-break-inside: avoid;
+      font-size: 10pt;
+    }
+
+    .entry-compact strong {
+      font-weight: 700;
+    }
+
+    .entry-compact .compact-meta {
+      color: var(--text-soft);
+      font-style: italic;
+    }
+
+    /* --- Impression / PDF --- */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+
+      a {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      h2 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .entry, .entry-compact {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .page-break-before {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .keep-together {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 20mm 14mm 14mm 14mm;
+    }
+
+    @page :first {
+      margin-top: 12mm;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       EN-TÊTE
+       ============================================================ -->
+  <header>
+    <h1>Boukary DIALLO</h1>
+    <p class="job-title">Ingénieur DevOps &amp; Cloud</p>
+
+    <address class="contact">
+      <span>Ouagadougou, Burkina Faso</span>
+      <span>+226 74 50 54 93</span>
+      <span><a href="mailto:hello@boukarydiallo.com">hello@boukarydiallo.com</a></span>
+      <span><a href="https://www.boukarydiallo.com">www.boukarydiallo.com</a></span>
+      <span><a href="https://linkedin.com/in/BoukaryDiallo">linkedin.com/in/BoukaryDiallo</a></span>
+      <span><a href="https://github.com/BoukaryDiallo">github.com/BoukaryDiallo</a></span>
+    </address>
+  </header>
+
+  <!-- ============================================================
+       PROFIL
+       ============================================================ -->
+  <section>
+    <h2>Profil</h2>
+    <p class="summary">
+      Développeur full-stack avec une forte appétence pour l'infrastructure et l'automatisation,
+      je conçois, conteneurise et déploie des plateformes cloud-native sur Kubernetes. Maîtrise
+      de Docker, Terraform, Ansible et PostgreSQL en haute disponibilité avec CloudNativePG. Ma
+      double compétence dev/ops m'offre une vision bout-en-bout, du code applicatif jusqu'au
+      déploiement automatisé en production. Rigoureux, autonome et en apprentissage continu, je
+      vise des architectures fiables, scalables et observables.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       COMPÉTENCES TECHNIQUES
+       (placées en haut : un recruteur DevOps scanne la stack d'abord)
+       ============================================================ -->
+  <section>
+    <h2>Compétences techniques</h2>
+
+    <p class="skills-group">
+      <span class="skills-label">Conteneurisation et orchestration :</span>
+      Docker, Kubernetes.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Infrastructure as Code :</span>
+      Terraform, Ansible.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Bases de données haute disponibilité :</span>
+      PostgreSQL avec CloudNativePG (opérateur Kubernetes), SQLite.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Cloud et stockage objet :</span>
+      Cloudflare R2, AWS S3.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Reverse proxy et réseau :</span>
+      Traefik, équipements MikroTik.
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Développement et scripting :</span>
+      Python (FastAPI), JavaScript / TypeScript (Node.js, AdonisJS), PHP (Laravel).
+    </p>
+    <p class="skills-group">
+      <span class="skills-label">Architectures :</span>
+      Cloud-native, microservices, API REST, multi-tenant, N-tiers, hexagonale.
+    </p>
+
+    <!--
+      Suggestions à ajouter si tu les maîtrises (recruteurs DevOps les attendent presque toujours) :
+      - CI/CD : GitHub Actions, GitLab CI, ArgoCD, Jenkins
+      - Observabilité : Prometheus, Grafana, Loki, OpenTelemetry
+      - Système : Linux (Ubuntu, Debian), Bash, Git
+      - Sécurité : Secrets management (Vault, Sealed Secrets), TLS, OIDC
+      - Service mesh / ingress : Istio, Cilium, Ingress-NGINX
+    -->
+  </section>
+
+  <!-- ============================================================
+       EXPÉRIENCE PROFESSIONNELLE
+       ============================================================ -->
+  <section>
+    <h2>Expérience professionnelle</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur Full-Stack</h3>
+      </div>
+      <p class="company">SLIMAT SARL, Ouagadougou, Burkina Faso</p>
+      <p class="meta">Octobre 2025 à aujourd'hui</p>
+      <ul>
+        <li>Conception et livraison de projets internes et prototypes de bout en bout, incluant la mise en place de l'infrastructure de déploiement (conteneurisation, orchestration).</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur back-end et mobile</h3>
+      </div>
+      <p class="company">Cortexia LLC, Québec, Canada (à distance)</p>
+      <p class="meta">Juillet 2025 à octobre 2025</p>
+      <ul>
+        <li>Développement d'une API FastAPI conteneurisée pour la vérification de correspondance faciale via FAISS, pensée pour un déploiement cloud.</li>
+        <li>Conception d'une application mobile d'enrôlement biométrique (reconnaissance faciale et empreinte digitale).</li>
+      </ul>
+      <p class="contact-ref">Référent : Dr Arthur Sawadogo, +1 (581) 899-1011.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Développeur Full-Stack</h3>
+      </div>
+      <p class="company">UVATIS LLC, Ouagadougou, Burkina Faso</p>
+      <p class="meta">Mars 2022 à mai 2026</p>
+      <ul>
+        <li>Mise en œuvre de bases PostgreSQL en haute disponibilité via CloudNativePG (CNPG) sur Kubernetes.</li>
+        <li>Conception et déploiement de back-ends (AdonisJS, Laravel) conteneurisés, exposés derrière Traefik.</li>
+        <li>Intégration de stockage objet (Cloudflare R2, AWS S3) pour la persistance des assets applicatifs.</li>
+      </ul>
+      <p class="contact-ref">Référent : Romaric Anicet Tenkodogo, +226 58 61 69 34.</p>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       PROJETS
+       Unet mis en projet phare : c'est l'argument de vente principal
+       pour un poste DevOps.
+       ============================================================ -->
+  <section>
+    <h2>Projet phare</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Unet</h3>
+        <span class="entry-link"><a href="https://www.boukarydiallo.com/projects/unet">boukarydiallo.com/projects/unet</a></span>
+      </div>
+      <p class="company">Plateforme SaaS cloud-native multi-tenant</p>
+      <p class="meta">Janvier 2026</p>
+      <ul>
+        <li>Architecture cloud-native déployée sur Kubernetes, combinant la gestion centralisée d'infrastructures réseau MikroTik et l'exploitation de boutiques e-commerce.</li>
+        <li>Bases PostgreSQL en haute disponibilité avec CloudNativePG ; reverse proxy et certificats TLS automatisés via Traefik ; stockage objet sur Cloudflare R2.</li>
+        <li>Infrastructure provisionnée par code (Terraform, Ansible) et conçue pour le déploiement multi-tenant scalable.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Autres projets</h2>
+
+    <p class="entry-compact">
+      <strong>AB Auto</strong> <span class="compact-meta">(Juin 2025)</span> :
+      application mobile et web e-commerce de pièces détachées automobiles avec moteur de recherche dédié.
+      <a href="https://www.boukarydiallo.com/projects/ab-auto">boukarydiallo.com/projects/ab-auto</a>
+    </p>
+    <p class="entry-compact">
+      <strong>Sino Express</strong> <span class="compact-meta">(Janvier 2025)</span> :
+      plateforme d'accompagnement d'étudiants pour bourses d'études en Chine et sourcing import.
+      <a href="https://www.boukarydiallo.com/projects/sino-express">boukarydiallo.com/projects/sino-express</a>
+    </p>
+    <p class="entry-compact">
+      <strong>Fasomaths</strong> <span class="compact-meta">(Décembre 2024)</span> :
+      application mobile éducative pour élèves de Terminale avec assistance par IA.
+      <a href="https://www.boukarydiallo.com/projects/fasomaths">boukarydiallo.com/projects/fasomaths</a>
+    </p>
+    <p class="entry-compact">
+      <strong>QBC-PLUS</strong> <span class="compact-meta">(Janvier 2023)</span> :
+      extension e-commerce d'une quincaillerie physique.
+      <a href="https://www.boukarydiallo.com/projects/qbc-plus">boukarydiallo.com/projects/qbc-plus</a>
+    </p>
+  </section>
+
+  <!-- ============================================================
+       FORMATION
+       ============================================================ -->
+  <section>
+    <h2>Formation</h2>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Licence</h3>
+      </div>
+      <p class="company">IFOAD, Université Joseph Ki-Zerbo, Ouagadougou (à distance)</p>
+      <p class="meta">Depuis octobre 2023</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3>Baccalauréat C, série scientifique</h3>
+      </div>
+      <p class="company">Lycée Scientifique National, Bobo-Dioulasso, Burkina Faso</p>
+      <p class="meta">Octobre 2020 à juillet 2023</p>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       LANGUES
+       ============================================================ -->
+  <section>
+    <h2>Langues</h2>
+    <p class="lang-line"><span class="lang-name">Français</span> : langue maternelle.</p>
+    <p class="lang-line"><span class="lang-name">Anglais</span> : niveau intermédiaire (B1).</p>
+  </section>
+
+</body>
+</html>

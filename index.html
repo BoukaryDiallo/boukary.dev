@@ -338,12 +338,13 @@
             Projets
           </h2>
           <p class="text-gray-600 dark:text-gray-400 mt-6 max-w-2xl mx-auto">
-            Une sélection de projets que j'ai développés et déployés
+            Une sélection de projets que j'ai développés et déployés.
+            Cliquez sur une carte pour voir le détail du projet.
           </p>
         </div>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div class="reveal">
-            <div class="project-card card card-hover h-full">
+            <div class="project-card card card-hover h-full cursor-pointer" data-detail-url="/projects/unet/" role="link" tabindex="0">
               <div class="project-image">
                 <img src="images/projects/unet.png" alt="Unet">
               </div>
@@ -352,29 +353,30 @@
                   <h3 class="font-display text-lg text-gray-900 dark:text-white">Unet</h3>
                 </div>
                 <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
-                  Plateforme SaaS multitenant de gestion de routeurs MikroTik à distance via VPN, avec hotspot, tickets et monitoring.
+                  Plateforme SaaS multitenant : chaque client ouvre sa boutique en ligne sur son sous-domaine (façon Shopify / Chariow) et peut gérer son réseau MikroTik depuis le même portail.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tag">Kubernetes</span>
                   <span class="tag">AdonisJS</span>
                   <span class="tag">NuxtJS</span>
                   <span class="tag">PostgreSQL</span>
-                  <span class="tag">MikroTik API</span>
-                  <span class="tag">Hetzner</span>
+                  <span class="tag">Traefik</span>
                 </div>
-                <div class="flex items-center gap-4">
-                  <a href="https://status.uvatis.com" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
-                    Status cluster <i class="fas fa-arrow-right text-xs"></i>
+                <div class="flex items-center justify-between gap-4 flex-wrap">
+                  <a href="/projects/unet/" class="text-primary text-sm font-medium hover:underline inline-flex items-center gap-1">
+                    Voir les détails <i class="fas fa-arrow-right text-xs"></i>
                   </a>
-                  <a href="https://unet.uvatis.com" target="_blank" class="text-gray-500 text-sm hover:underline">
-                    Plateforme
-                  </a>
+                  <div class="flex items-center gap-3">
+                    <a href="https://status.uvatis.com" target="_blank" class="text-gray-500 text-sm hover:underline" onclick="event.stopPropagation()">Status</a>
+                    <a href="https://unet.uvatis.com" target="_blank" class="text-gray-500 text-sm hover:underline" onclick="event.stopPropagation()">Plateforme</a>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
           
           <div class="reveal">
-            <div class="project-card card card-hover h-full">
+            <div class="project-card card card-hover h-full cursor-pointer" data-detail-url="/projects/fasomaths/" role="link" tabindex="0">
               <div class="project-image">
                 <img src="images/projects/fasomaths.png" alt="Fasomaths">
               </div>
@@ -390,16 +392,17 @@
                   <span class="tag">Redis</span>
                   <span class="tag">Cloudflare</span>
                 </div>
-                <div class="flex items-center gap-4">
-                  <a href="https://fasomaths.uvatis.com" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
-                    Site officiel <i class="fas fa-arrow-right text-xs"></i>
+                <div class="flex items-center justify-between gap-4 flex-wrap">
+                  <a href="/projects/fasomaths/" class="text-primary text-sm font-medium hover:underline inline-flex items-center gap-1">
+                    Voir les détails <i class="fas fa-arrow-right text-xs"></i>
                   </a>
+                  <a href="https://fasomaths.uvatis.com" target="_blank" class="text-gray-500 text-sm hover:underline" onclick="event.stopPropagation()">Site officiel</a>
                 </div>
               </div>
             </div>
           </div>
           <div class="reveal">
-            <div class="project-card card card-hover h-full">
+            <div class="project-card card card-hover h-full cursor-pointer" data-detail-url="/projects/qbc-plus/" role="link" tabindex="0">
               <div class="project-image">
                 <img src="images/projects/qbcplus.png" alt="QBC-PLUS">
               </div>
@@ -414,9 +417,12 @@
                   <span class="tag">PostgreSQL</span>
                   <span class="tag">Ligdicash</span>
                 </div>
-                <a href="https://www.qbcplus.net" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
-                  Version web <i class="fas fa-arrow-right text-xs"></i>
-                </a>
+                <div class="flex items-center justify-between gap-4 flex-wrap">
+                  <a href="/projects/qbc-plus/" class="text-primary text-sm font-medium hover:underline inline-flex items-center gap-1">
+                    Voir les détails <i class="fas fa-arrow-right text-xs"></i>
+                  </a>
+                  <a href="https://www.qbcplus.net" target="_blank" class="text-gray-500 text-sm hover:underline" onclick="event.stopPropagation()">Version web</a>
+                </div>
               </div>
             </div>
           </div>
@@ -464,7 +470,7 @@
             </div>
           </div>
           <div class="reveal">
-            <div class="project-card card card-hover h-full">
+            <div class="project-card card card-hover h-full cursor-pointer" data-detail-url="/projects/sino-express/" role="link" tabindex="0">
               <div class="project-image">
                 <img src="images/projects/sinoexpress.png" alt="Sino Express">
               </div>
@@ -478,9 +484,12 @@
                   <span class="tag">TailwindCSS</span>
                   <span class="tag">Storybook</span>
                 </div>
-                <a href="https://www.sinoexpress-et-academie.fr/" target="_blank" class="text-primary text-sm hover:underline inline-flex items-center gap-1">
-                  Site officiel <i class="fas fa-arrow-right text-xs"></i>
-                </a>
+                <div class="flex items-center justify-between gap-4 flex-wrap">
+                  <a href="/projects/sino-express/" class="text-primary text-sm font-medium hover:underline inline-flex items-center gap-1">
+                    Voir les détails <i class="fas fa-arrow-right text-xs"></i>
+                  </a>
+                  <a href="https://www.sinoexpress-et-academie.fr/" target="_blank" class="text-gray-500 text-sm hover:underline" onclick="event.stopPropagation()">Site officiel</a>
+                </div>
               </div>
             </div>
           </div>
